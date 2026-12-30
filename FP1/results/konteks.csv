@@ -1,0 +1,3 @@
+konteks,recall
+hybrid top-5,0.75
+hybrid top-5 + ekspansi sanksi,0.812

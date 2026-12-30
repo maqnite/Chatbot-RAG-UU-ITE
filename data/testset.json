@@ -1,0 +1,381 @@
+[
+ {
+  "no": 1,
+  "kategori": "definisi",
+  "pertanyaan": "Apa yang dimaksud dengan Informasi Elektronik?",
+  "jawaban": "Menurut Pasal 1 angka 1, Informasi Elektronik adalah satu atau sekumpulan data elektronik, termasuk tulisan, suara, gambar, peta, foto, surat elektronik, huruf, tanda, angka, kode akses, simbol, atau perforasi yang telah diolah yang memiliki arti atau dapat dipahami oleh orang yang mampu memahaminya.",
+  "rujukan": [
+   "P1.1@2016"
+  ]
+ },
+ {
+  "no": 2,
+  "kategori": "definisi",
+  "pertanyaan": "Apa itu Tanda Tangan Elektronik?",
+  "jawaban": "Menurut Pasal 1 angka 12, Tanda Tangan Elektronik adalah tanda tangan yang terdiri atas Informasi Elektronik yang dilekatkan, terasosiasi atau terkait dengan Informasi Elektronik lainnya yang digunakan sebagai alat verifikasi dan autentikasi.",
+  "rujukan": [
+   "P1.12@2016"
+  ]
+ },
+ {
+  "no": 3,
+  "kategori": "definisi",
+  "pertanyaan": "Siapa yang disebut Penyelenggara Sistem Elektronik?",
+  "jawaban": "Menurut Pasal 1 angka 6a, Penyelenggara Sistem Elektronik adalah setiap orang, penyelenggara negara, badan usaha, dan masyarakat yang menyediakan, mengelola, dan/atau mengoperasikan Sistem Elektronik kepada pengguna untuk keperluan dirinya dan/atau pihak lain.",
+  "rujukan": [
+   "P1.6a@2016"
+  ]
+ },
+ {
+  "no": 4,
+  "kategori": "definisi",
+  "pertanyaan": "Apa pengertian Nama Domain?",
+  "jawaban": "Menurut Pasal 1 angka 20, Nama Domain adalah alamat internet penyelenggara negara, orang, badan usaha, dan/atau masyarakat yang dapat digunakan berkomunikasi melalui internet, berupa kode atau susunan karakter yang unik untuk menunjukkan lokasi tertentu dalam internet.",
+  "rujukan": [
+   "P1.20@2016"
+  ]
+ },
+ {
+  "no": 5,
+  "kategori": "pembuktian",
+  "pertanyaan": "Apakah hasil cetak dokumen elektronik sah sebagai alat bukti hukum?",
+  "jawaban": "Ya. Menurut Pasal 5 ayat (1), Informasi Elektronik dan/atau Dokumen Elektronik dan/atau hasil cetaknya merupakan alat bukti hukum yang sah.",
+  "rujukan": [
+   "P5-1@2024"
+  ]
+ },
+ {
+  "no": 6,
+  "kategori": "tanda tangan",
+  "pertanyaan": "Apa syarat Tanda Tangan Elektronik memiliki kekuatan hukum yang sah?",
+  "jawaban": "Menurut Pasal 11 ayat (1): data pembuatan tanda tangan terkait hanya kepada Penanda Tangan dan hanya berada dalam kuasanya saat penandatanganan; perubahan tanda tangan dan informasi terkait setelah penandatanganan dapat diketahui; ada cara mengidentifikasi Penanda Tangan; dan ada cara menunjukkan persetujuan Penanda Tangan.",
+  "rujukan": [
+   "P11-1@2008"
+  ]
+ },
+ {
+  "no": 7,
+  "kategori": "sertifikasi",
+  "pertanyaan": "Layanan apa saja yang dapat diselenggarakan Penyelenggara Sertifikasi Elektronik?",
+  "jawaban": "Menurut Pasal 13A ayat (1): tanda tangan elektronik, segel elektronik, penanda waktu elektronik, layanan pengiriman elektronik tercatat, autentikasi situs web, preservasi tanda tangan dan/atau segel elektronik, identitas digital, dan layanan lain yang menggunakan Sertifikat Elektronik.",
+  "rujukan": [
+   "P13A-1@2024"
+  ]
+ },
+ {
+  "no": 8,
+  "kategori": "sertifikasi",
+  "pertanyaan": "Apakah Penyelenggara Sertifikasi Elektronik harus berbadan hukum Indonesia?",
+  "jawaban": "Ya. Menurut Pasal 13 ayat (3), yang beroperasi di Indonesia harus berbadan hukum Indonesia dan berdomisili di Indonesia, dengan pengecualian pada ayat (4) jika layanannya belum tersedia di Indonesia.",
+  "rujukan": [
+   "P13-3@2024",
+   "P13-4@2024"
+  ]
+ },
+ {
+  "no": 9,
+  "kategori": "anak",
+  "pertanyaan": "Apa kewajiban Penyelenggara Sistem Elektronik terkait anak yang memakai layanannya?",
+  "jawaban": "Menurut Pasal 16A, wajib memberikan pelindungan bagi anak, antara lain menyediakan informasi batas usia minimum, mekanisme verifikasi pengguna anak, dan mekanisme pelaporan penyalahgunaan.",
+  "rujukan": [
+   "P16A-1@2024",
+   "P16A-4@2024"
+  ]
+ },
+ {
+  "no": 10,
+  "kategori": "anak",
+  "pertanyaan": "Apa sanksi jika platform melanggar kewajiban pelindungan anak?",
+  "jawaban": "Menurut Pasal 16B, dikenai sanksi administratif berupa teguran tertulis, denda administratif, penghentian sementara, dan/atau pemutusan akses.",
+  "rujukan": [
+   "P16B-1@2024",
+   "P16B-2@2024"
+  ]
+ },
+ {
+  "no": 11,
+  "kategori": "transaksi",
+  "pertanyaan": "Transaksi elektronik berisiko tinggi harus menggunakan apa?",
+  "jawaban": "Menurut Pasal 17 ayat (2a), menggunakan Tanda Tangan Elektronik yang diamankan dengan Sertifikat Elektronik.",
+  "rujukan": [
+   "P17-2a@2024"
+  ]
+ },
+ {
+  "no": 12,
+  "kategori": "transaksi",
+  "pertanyaan": "Kapan kontrak elektronik internasional berklausula baku tunduk pada hukum Indonesia?",
+  "jawaban": "Menurut Pasal 18A ayat (1), jika pengguna layanan berasal dari Indonesia dan memberi persetujuan dari yurisdiksi Indonesia, tempat pelaksanaan kontrak ada di Indonesia, dan/atau penyelenggara memiliki tempat usaha atau berkegiatan usaha di Indonesia.",
+  "rujukan": [
+   "P18A-1@2024"
+  ]
+ },
+ {
+  "no": 13,
+  "kategori": "transaksi",
+  "pertanyaan": "Kapan suatu transaksi elektronik dianggap terjadi?",
+  "jawaban": "Menurut Pasal 20 ayat (1), kecuali ditentukan lain oleh para pihak, pada saat penawaran transaksi yang dikirim Pengirim telah diterima dan disetujui Penerima.",
+  "rujukan": [
+   "P20-1@2008"
+  ]
+ },
+ {
+  "no": 14,
+  "kategori": "data pribadi",
+  "pertanyaan": "Bisakah saya meminta penghapusan informasi tentang saya yang sudah tidak relevan?",
+  "jawaban": "Bisa. Menurut Pasal 26 ayat (3), Penyelenggara Sistem Elektronik wajib menghapus informasi yang tidak relevan di bawah kendalinya atas permintaan orang yang bersangkutan berdasarkan penetapan pengadilan.",
+  "rujukan": [
+   "P26-3@2016"
+  ]
+ },
+ {
+  "no": 15,
+  "kategori": "data pribadi",
+  "pertanyaan": "Apakah penggunaan data pribadi lewat media elektronik perlu persetujuan?",
+  "jawaban": "Ya. Menurut Pasal 26 ayat (1), kecuali ditentukan lain oleh peraturan perundang-undangan, harus atas persetujuan orang yang bersangkutan.",
+  "rujukan": [
+   "P26-1@2016"
+  ]
+ },
+ {
+  "no": 16,
+  "kategori": "akses ilegal",
+  "pertanyaan": "Apa hukuman mengakses komputer milik orang lain tanpa hak?",
+  "jawaban": "Perbuatan diatur Pasal 30 ayat (1); menurut Pasal 46 ayat (1) dipidana penjara paling lama 6 tahun dan/atau denda paling banyak Rp600.000.000.",
+  "rujukan": [
+   "P30-1@2008",
+   "P46-1@2008"
+  ]
+ },
+ {
+  "no": 17,
+  "kategori": "akses ilegal",
+  "pertanyaan": "Berapa ancaman pidana membobol sistem pengamanan komputer?",
+  "jawaban": "Pasal 30 ayat (3) juncto Pasal 46 ayat (3): penjara paling lama 8 tahun dan/atau denda paling banyak Rp800.000.000.",
+  "rujukan": [
+   "P30-3@2008",
+   "P46-3@2008"
+  ]
+ },
+ {
+  "no": 18,
+  "kategori": "intersepsi",
+  "pertanyaan": "Apakah menyadap komunikasi elektronik orang lain dilarang?",
+  "jawaban": "Ya. Pasal 31 ayat (1) dan (2) melarang intersepsi atau penyadapan tanpa hak, kecuali untuk penegakan hukum atas permintaan kepolisian, kejaksaan, atau institusi lain yang berwenang (ayat 3).",
+  "rujukan": [
+   "P31-1@2016",
+   "P31-2@2016",
+   "P31-3@2016"
+  ]
+ },
+ {
+  "no": 19,
+  "kategori": "data",
+  "pertanyaan": "Apa ancaman pidana bagi orang yang mengubah atau merusak dokumen elektronik milik orang lain?",
+  "jawaban": "Pasal 32 ayat (1) juncto Pasal 48 ayat (1): penjara paling lama 8 tahun dan/atau denda paling banyak Rp2.000.000.000.",
+  "rujukan": [
+   "P32-1@2008",
+   "P48-1@2008"
+  ]
+ },
+ {
+  "no": 20,
+  "kategori": "manipulasi",
+  "pertanyaan": "Apa hukuman memalsukan dokumen elektronik agar dianggap data otentik?",
+  "jawaban": "Pasal 35 juncto Pasal 51 ayat (1): penjara paling lama 12 tahun dan/atau denda paling banyak Rp12.000.000.000.",
+  "rujukan": [
+   "P35@2008",
+   "P51-1@2008"
+  ]
+ },
+ {
+  "no": 21,
+  "kategori": "kesusilaan",
+  "pertanyaan": "Apakah penyebaran konten asusila masih diatur di UU ITE?",
+  "jawaban": "Pasal 27 ayat (1) UU 1/2024 melarang penyiaran atau pendistribusian konten yang melanggar kesusilaan untuk diketahui umum. Ketentuan ini sudah tidak berlaku sejak KUHP diberlakukan pada 2 Januari 2026.",
+  "rujukan": [
+   "P27-1@2024"
+  ]
+ },
+ {
+  "no": 22,
+  "kategori": "kesusilaan",
+  "pertanyaan": "Kapan penyebaran konten melanggar kesusilaan tidak dipidana menurut UU 1 Tahun 2024?",
+  "jawaban": "Menurut Pasal 45 ayat (2), jika demi kepentingan umum, untuk pembelaan diri, atau kontennya karya seni, budaya, olahraga, kesehatan, dan/atau ilmu pengetahuan. Ketentuan ini sudah tidak berlaku sejak KUHP diberlakukan pada 2 Januari 2026.",
+  "rujukan": [
+   "P45-2@2024"
+  ]
+ },
+ {
+  "no": 23,
+  "kategori": "judi",
+  "pertanyaan": "Berapa ancaman pidana menyebarkan konten perjudian online?",
+  "jawaban": "Pasal 27 ayat (2) juncto Pasal 45 ayat (3): penjara paling lama 10 tahun dan/atau denda paling banyak Rp10.000.000.000.",
+  "rujukan": [
+   "P27-2@2024",
+   "P45-3@2024"
+  ]
+ },
+ {
+  "no": 24,
+  "kategori": "judi",
+  "pertanyaan": "Apakah hukuman untuk konten judi online berubah dibanding aturan sebelumnya?",
+  "jawaban": "Ya. Dalam UU 19/2016 paling lama 6 tahun dan/atau denda Rp1.000.000.000; UU 1/2024 menaikkannya menjadi paling lama 10 tahun dan/atau denda Rp10.000.000.000 (Pasal 45 ayat (3)).",
+  "rujukan": [
+   "P45-3@2024"
+  ]
+ },
+ {
+  "no": 25,
+  "kategori": "pencemaran",
+  "pertanyaan": "Pasal mana yang mengatur pencemaran nama baik dalam UU ITE dan apakah masih berlaku?",
+  "jawaban": "Semula Pasal 27 ayat (3), dihapus oleh UU 1/2024 dan diganti Pasal 27A. Ketentuan ini sudah tidak berlaku sejak KUHP diberlakukan pada 2 Januari 2026.",
+  "rujukan": [
+   "P27A@2024",
+   "P27-3@2008"
+  ]
+ },
+ {
+  "no": 26,
+  "kategori": "pencemaran",
+  "pertanyaan": "Apakah Pasal 27 ayat (3) UU ITE masih ada?",
+  "jawaban": "Tidak. Pasal 27 ayat (3) sudah dihapus oleh UU 1/2024; materinya diatur dalam Pasal 27A, yang juga berakhir sejak KUHP diberlakukan.",
+  "rujukan": [
+   "P27-3@2008",
+   "P27A@2024"
+  ]
+ },
+ {
+  "no": 27,
+  "kategori": "pencemaran",
+  "pertanyaan": "Siapa yang boleh mengadukan tindak pidana menyerang nama baik menurut UU 1 Tahun 2024?",
+  "jawaban": "Menurut Pasal 45 ayat (5), hanya korban atau orang yang terkena tindak pidana, bukan badan hukum. Ketentuan ini sudah tidak berlaku sejak KUHP diberlakukan pada 2 Januari 2026.",
+  "rujukan": [
+   "P45-5@2024"
+  ]
+ },
+ {
+  "no": 28,
+  "kategori": "pemerasan",
+  "pertanyaan": "Apa hukuman memeras orang dengan ancaman kekerasan melalui media elektronik?",
+  "jawaban": "Pasal 27B ayat (1) juncto Pasal 45 ayat (8): penjara paling lama 6 tahun dan/atau denda paling banyak Rp1.000.000.000.",
+  "rujukan": [
+   "P27B-1@2024",
+   "P45-8@2024"
+  ]
+ },
+ {
+  "no": 29,
+  "kategori": "pemerasan",
+  "pertanyaan": "Bagaimana aturan jika seseorang diancam akan dibuka rahasianya agar menyerahkan uang?",
+  "jawaban": "Pasal 27B ayat (2) juncto Pasal 45 ayat (10): penjara paling lama 6 tahun dan/atau denda paling banyak Rp1.000.000.000, dan hanya dapat dituntut atas pengaduan korban.",
+  "rujukan": [
+   "P27B-2@2024",
+   "P45-10@2024",
+   "P45-11@2024"
+  ]
+ },
+ {
+  "no": 30,
+  "kategori": "berita bohong",
+  "pertanyaan": "Apa ancaman menyebarkan berita bohong yang merugikan konsumen?",
+  "jawaban": "Pasal 28 ayat (1) juncto Pasal 45A ayat (1): penjara paling lama 6 tahun dan/atau denda paling banyak Rp1.000.000.000.",
+  "rujukan": [
+   "P28-1@2024",
+   "P45A-1@2024"
+  ]
+ },
+ {
+  "no": 31,
+  "kategori": "kebencian",
+  "pertanyaan": "Apakah ujaran kebencian berbasis SARA masih dipidana lewat UU ITE?",
+  "jawaban": "Diatur Pasal 28 ayat (2) juncto Pasal 45A ayat (2) dengan ancaman paling lama 6 tahun dan/atau denda Rp1.000.000.000. Ketentuan ini sudah tidak berlaku sejak KUHP diberlakukan pada 2 Januari 2026.",
+  "rujukan": [
+   "P28-2@2024",
+   "P45A-2@2024"
+  ]
+ },
+ {
+  "no": 32,
+  "kategori": "berita bohong",
+  "pertanyaan": "Bagaimana UU ITE mengatur hoaks yang menimbulkan kerusuhan?",
+  "jawaban": "Pasal 28 ayat (3) juncto Pasal 45A ayat (3): penjara paling lama 6 tahun dan/atau denda Rp1.000.000.000. Ketentuan ini sudah tidak berlaku sejak KUHP diberlakukan pada 2 Januari 2026.",
+  "rujukan": [
+   "P28-3@2024",
+   "P45A-3@2024"
+  ]
+ },
+ {
+  "no": 33,
+  "kategori": "ancaman",
+  "pertanyaan": "Apa hukuman mengirim ancaman kekerasan langsung kepada korban lewat pesan elektronik?",
+  "jawaban": "Pasal 29 juncto Pasal 45B: penjara paling lama 4 tahun dan/atau denda paling banyak Rp750.000.000.",
+  "rujukan": [
+   "P29@2024",
+   "P45B@2024"
+  ]
+ },
+ {
+  "no": 34,
+  "kategori": "pemerintah",
+  "pertanyaan": "Apa wewenang pemerintah terhadap konten yang melanggar hukum?",
+  "jawaban": "Menurut Pasal 40 ayat (2b), pemerintah berwenang memutus akses dan/atau memerintahkan Penyelenggara Sistem Elektronik memutus akses terhadap konten yang melanggar hukum.",
+  "rujukan": [
+   "P40-2b@2024"
+  ]
+ },
+ {
+  "no": 35,
+  "kategori": "pemerintah",
+  "pertanyaan": "Dapatkah pemerintah memerintahkan moderasi konten yang berbahaya bagi nyawa?",
+  "jawaban": "Ya. Menurut Pasal 40 ayat (2d), pemerintah berwenang memerintahkan moderasi konten yang berbahaya bagi keselamatan nyawa atau kesehatan individu atau masyarakat.",
+  "rujukan": [
+   "P40-2d@2024"
+  ]
+ },
+ {
+  "no": 36,
+  "kategori": "penyidikan",
+  "pertanyaan": "Bisakah penyidik PPNS memblokir rekening bank dalam perkara ITE?",
+  "jawaban": "Menurut Pasal 43 ayat (5) huruf l, penyidik dapat memerintahkan Penyelenggara Sistem Elektronik memutus akses sementara terhadap akun media sosial, rekening bank, uang elektronik, dan/atau aset digital.",
+  "rujukan": [
+   "P43-5@2024"
+  ]
+ },
+ {
+  "no": 37,
+  "kategori": "gugatan",
+  "pertanyaan": "Apakah masyarakat bisa menggugat penyelenggara sistem elektronik secara bersama-sama?",
+  "jawaban": "Bisa. Menurut Pasal 38 ayat (2), masyarakat dapat mengajukan gugatan perwakilan terhadap penyelenggara yang merugikan masyarakat.",
+  "rujukan": [
+   "P38-2@2008"
+  ]
+ },
+ {
+  "no": 38,
+  "kategori": "pemberatan",
+  "pertanyaan": "Bagaimana jika tindak pidana ITE dilakukan oleh korporasi?",
+  "jawaban": "Menurut Pasal 52 ayat (4), untuk Pasal 27 sampai 37 yang dilakukan korporasi dipidana dengan pidana pokok ditambah dua pertiga.",
+  "rujukan": [
+   "P52-4@2008"
+  ]
+ },
+ {
+  "no": 39,
+  "kategori": "wilayah",
+  "pertanyaan": "Apakah UU ITE berlaku untuk perbuatan yang dilakukan di luar Indonesia?",
+  "jawaban": "Ya. Menurut Pasal 2, berlaku untuk perbuatan di dalam maupun di luar wilayah Indonesia yang berakibat hukum di Indonesia dan merugikan kepentingan Indonesia.",
+  "rujukan": [
+   "P2@2008"
+  ]
+ },
+ {
+  "no": 40,
+  "kategori": "nama domain",
+  "pertanyaan": "Apa prinsip kepemilikan Nama Domain?",
+  "jawaban": "Menurut Pasal 23 ayat (1), setiap penyelenggara negara, orang, badan usaha, dan/atau masyarakat berhak memiliki Nama Domain berdasarkan prinsip pendaftar pertama.",
+  "rujukan": [
+   "P23-1@2008"
+  ]
+ }
+]

@@ -1,0 +1,9 @@
+pypdf
+numpy
+rank_bm25
+sentence-transformers
+rouge-score
+bert-score
+ollama
+gradio
+pandas

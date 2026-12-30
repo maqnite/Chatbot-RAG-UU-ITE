@@ -1,0 +1,2171 @@
+[
+ {
+  "pasal": "1",
+  "ayat": "",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Dalam Undang-Undang ini yang dimaksud dengan: 1. Informasi Elektronik adalah satu atau sekumpulan data elektronik, termasuk tetapi tidak terbatas pada tulisan, suara, gambar, peta, rancangan, foto, electronic data interchange (EDI), surat elektronik ( electronic mail) , telegram, teleks, telecopy atau sejenisnya, huruf, tanda, angka, Kode Akses, simbol, atau perforasi yang telah diolah yang memiliki arti atau dapat dipahami oleh orang yang mampu memahaminya. 2. Transaksi Elektronik adalah perbuatan hukum yang dilakukan dengan menggunakan Komputer, jaringan Komputer, dan/atau media elektronik lainnya. 3. Teknologi Informasi adalah suatu teknik untuk mengumpulkan, menyiapkan, menyimpan, memproses, mengumumkan, menganalisis, dan/atau menyebarkan informasi. 4. Dokumen Elektronik adalah setiap Informasi Elektronik yang dibuat, diteruskan, dikirimkan, diterima, atau disimpan dalam bentuk analog, digital, elektromagnetik, optikal, atau sejenisnya, yang dapat dilihat, ditampilkan, dan/atau didengar melalui Komputer atau Sistem Elektronik, termasuk tetapi tidak terbatas pada tulisan, suara, gambar, peta, rancangan, foto atau sejenisnya, huruf, tanda, angka, Kode Akses, simbol atau perforasi yang memiliki makna atau arti atau dapat dipahami oleh orang yang mampu memahaminya. 5. Sistem Elektronik adalah serangkaian perangkat dan prosedur elektronik yang berfungsi mempersiapkan, mengumpulkan, mengolah, menganalisis, menyimpan, menampilkan, mengumumkan, mengirimkan, dan/atau menyebarkan Informasi Elektronik. 6. Penyelenggaraan Sistem Elektronik adalah pemanfaatan Sistem Elektronik oleh penyelenggara negara, Orang, Badan Usaha, dan/atau masyarakat. 7. Jaringan Sistem Elektronik adalah terhubungnya dua Sistem Elektronik atau lebih, yang bersifat tertutup ataupun terbuka. 8. Agen Elektronik adalah perangkat dari suatu Sistem Elektronik yang dibuat untuk melakukan suatu tindakan terhadap suatu Informasi Elektronik tertentu secara otomatis yang diselenggarakan oleh Orang. 9. Sertifikat Elektronik adalah sertifikat yang bersifat elektronik yang memuat Tanda Tangan Elektronik dan identitas yang menunjukkan status subjek hukum para pihak dalam Transaksi Elektronik yang dikeluarkan oleh Penyelenggara Sertifikasi Elektronik. 10. Penyelenggara Sertifikasi Elektronik adalah badan hukum yang berfungsi sebagai pihak yang layak dipercaya, yang memberikan dan mengaudit Sertifikat Elektronik. 11. Lembaga Sertifikasi Keandalan adalah lembaga independen yang dibentuk oleh profesional yang diakui, disahkan, dan diawasi oleh Pemerintah dengan kewenangan mengaudit dan mengeluarkan sertifikat keandalan dalam Transaksi Elektronik. 12. Tanda Tangan Elektronik adalah tanda tangan yang terdiri atas Informasi Elektronik yang dilekatkan, terasosiasi atau terkait dengan Informasi Elektronik lainnya yang digunakan sebagai alat verifikasi dan autentikasi. 13. Penanda Tangan adalah subjek hukum yang terasosiasikan atau terkait dengan Tanda Tangan Elektronik. 14. Komputer adalah alat untuk memproses data elektronik, magnetik, optik, atau sistem yang melaksanakan fungsi logika, aritmatika, dan penyimpanan. 15. Akses adalah kegiatan melakukan interaksi dengan Sistem Elektronik yang berdiri sendiri atau dalam jaringan. 16. Kode Akses adalah angka, huruf, simbol , karakter lainnya atau kombinasi di antaranya, yang merupakan kunci untuk dapat mengakses Komputer dan/atau Sistem Elektronik lainnya. 17. Kontrak Elektronik adalah perjanjian para pihak yang dibuat melalui Sistem Elektronik. 18. Pengirim adalah subjek hukum yang mengirimkan Informasi Elektronik dan/atau Dokumen Elektronik. 19. Penerima adalah subjek hukum yang menerima Informasi Elektronik dan/atau Dokumen Elektronik dari Pengirim. 20. Nama Domain adalah alamat internet penyelenggara negara, Orang, Badan Usaha, dan/atau masyarakat, yang dapat digunakan dalam berkomunikasi melalui internet, yang berupa kode atau susunan karakter yang bersifat unik untuk menunjukkan lokasi tertentu dalam internet. 21. Orang adalah orang perseorangan, baik warga negara Indonesia, warga negara asing, maupun badan hukum. 22. Badan Usaha adalah perusahaan perseorangan atau perusahaan persekutuan, baik yang berbadan hukum maupun yang tidak berbadan hukum. 23. Pemerintah adalah Menteri atau pejabat lainnya yang ditunjuk oleh Presiden.",
+  "id": "P1@2008"
+ },
+ {
+  "pasal": "1",
+  "ayat": "",
+  "sumber": "UU 19/2016",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Dalam Undang-Undang ini yang dimaksud dengan: 1. Informasi Elektronik adalah satu atau sekumpulan data elektronik, termasuk tetapi tidak terbatas pada tulisan, suara, gambar, peta, rancangan, foto, electronic data interchange (EDI), surat elektronik (electronic mail), telegram, teleks, telecopy atau sejenisnya, huruf, tanda, angka, Kode Akses, simbol, atau perforasi yang telah diolah yang memiliki arti atau dapat dipahami oleh orang yang mampu memahaminya. 2. Transaksi Elektronik adalah perbuatan hukum yang dilakukan dengan menggunakan Komputer, jaringan Komputer, dan/atau media elektronik lainnya. 3. Teknologi Informasi adalah suatu teknik untuk mengumpulkan, menyiapkan, menyimpan, memproses, mengumumkan, menganalisis, dan/atau menyebarkan informasi. 4. Dokumen Elektronik adalah setiap Informasi Elektronik yang dibuat, diteruskan, dikirimkan, diterima, atau disimpan dalam bentuk analog, digital, elektromagnetik, optikal, atau sejenisnya, yang dapat dilihat, ditampilkan, dan/atau didengar melalui Komputer atau Sistem Elektronik, termasuk tetapi tidak terbatas pada tulisan, suara, gambar, peta, rancangan, foto atau sejenisnya, huruf, tanda, angka, Kode Akses, simbol atau perforasi yang memiliki makna atau arti atau dapat dipahami oleh orang yang mampu memahaminya. 5. Sistem Elektronik adalah serangkaian perangkat dan prosedur elektronik yang berfungsi mempersiapkan, mengumpulkan, mengolah, menganalisis, menyimpan, menampilkan, mengumumkan, mengirimkan, dan/atau menyebarkan Informasi Elektronik. 6. Penyelenggaraan Sistem Elektronik adalah pemanfaatan Sistem Elektronik oleh penyelenggara negara, Orang, Badan Usaha, dan/atau masyarakat. 6a. Penyelenggara Sistem Elektronik adalah setiap Orang, penyelenggara negara, Badan Usaha, dan masyarakat yang menyediakan, mengelola, dan/atau mengoperasikan Sistem Elektronik, baik secara sendiri-sendiri maupun bersama-sama kepada pengguna Sistem Elektronik untuk keperluan dirinya dan/atau keperluan pihak lain. 7. Jaringan Sistem Elektronik adalah terhubungnya dua Sistem Elektronik atau lebih, yang bersifat tertutup ataupun terbuka. 8. Agen Elektronik adalah perangkat dari suatu Sistem Elektronik yang dibuat untuk melakukan suatu tindakan terhadap suatu Informasi Elektronik tertentu secara otomatis yang diselenggarakan oleh Orang. 9. Sertifikat Elektronik adalah sertifikat yang bersifat elektronik yang memuat Tanda Tangan Elektronik dan identitas yang menunjukkan status subjek hukum para pihak dalam Transaksi Elektronik yang dikeluarkan oleh Penyelenggara Sertifikasi Elektronik. 10. Penyelenggara Sertifikasi Elektronik adalah badan hukum yang berfungsi sebagai pihak yang layak dipercaya, yang memberikan dan mengaudit Sertifikat Elektronik. 11. Lembaga Sertifikasi Keandalan adalah lembaga independen yang dibentuk oleh profesional yang diakui, disahkan, dan diawasi oleh Pemerintah dengan kewenangan mengaudit dan mengeluarkan sertifikat keandalan dalam Transaksi Elektronik. 12. Tanda Tangan Elektronik adalah tanda tangan yang terdiri atas Informasi Elektronik yang dilekatkan, terasosiasi atau terkait dengan Informasi Elektronik lainnya yang digunakan sebagai alat verifikasi dan autentikasi. 13. Penanda Tangan adalah subjek hukum yang terasosiasikan atau terkait dengan Tanda Tangan Elektronik. 14. Komputer adalah alat untuk memproses data elektronik, magnetik, optik, atau sistem yang melaksanakan fungsi logika, aritmatika, dan penyimpanan. 15. Akses adalah kegiatan melakukan interaksi dengan Sistem Elektronik yang berdiri sendiri atau dalam jaringan. 16. Kode Akses adalah angka, huruf, simbol, karakter lainnya atau kombinasi di antaranya, yang merupakan kunci untuk dapat mengakses Komputer dan/atau Sistem Elektronik lainnya. 17. Kontrak Elektronik adalah perjanjian para pihak yang dibuat melalui Sistem Elektronik. 18. Pengirim adalah subjek hukum yang mengirimkan Informasi Elektronik dan/atau Dokumen Elektronik. 19. Penerima adalah subjek hukum yang menerima Informasi Elektronik dan/atau Dokumen Elektronik dari Pengirim. 20. Nama Domain adalah alamat internet penyelenggara negara, Orang, Badan Usaha, dan/atau masyarakat, yang dapat digunakan dalam berkomunikasi melalui internet, yang berupa kode atau susunan karakter yang bersifat unik untuk menunjukkan lokasi tertentu dalam internet. 21. Orang adalah orang perseorangan, baik warga negara Indonesia, warga negara asing, maupun badan hukum. 22. Badan Usaha adalah perusahaan perseorangan atau perusahaan persekutuan, baik yang berbadan hukum maupun yang tidak berbadan hukum. 23. Pemerintah adalah Menteri atau pejabat lainnya yang ditunjuk oleh Presiden.",
+  "id": "P1@2016"
+ },
+ {
+  "pasal": "2",
+  "ayat": "",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Undang-Undang ini berlaku untuk setiap Orang yang melakukan perbuatan hukum sebagaimana diatur dalam Undang-Undang ini, baik yang berada di wilayah hukum Indonesia maupun di luar wilayah hukum Indonesia, yang memiliki akibat hukum di wilayah hukum Indonesia dan/atau di luar wilayah hukum Indonesia dan merugikan kepentingan Indonesia.",
+  "id": "P2@2008"
+ },
+ {
+  "pasal": "3",
+  "ayat": "",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Pemanfaatan Teknologi Informasi dan Transaksi Elektronik dilaksanakan berdasarkan asas kepastian hukum, manfaat, kehati-hatian, iktikad baik, dan kebebasan memilih teknologi atau netral teknologi.",
+  "id": "P3@2008"
+ },
+ {
+  "pasal": "4",
+  "ayat": "",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Pemanfaatan Teknologi Informasi dan Transaksi Elektronik dilaksanakan dengan tujuan untuk: a. mencerdaskan kehidupan bangsa sebagai bagian dari masyarakat informasi dunia; b. mengembangkan perdagangan dan perekonomian nasional dalam rangka meningkatkan kesejahteraan masyarakat; c. meningkatkan efektivitas dan efisiensi pelayanan publik; d. membuka kesempatan seluas-luasnya kepada setiap Orang untuk memajukan pemikiran dan kemampuan di bidang penggunaan dan pemanfaatan Teknologi Informasi seoptimal mungkin dan bertanggung jawab; dan e. memberikan rasa aman, keadilan, dan kepastian hukum bagi pengguna dan penyelenggara Teknologi Informasi.",
+  "id": "P4@2008"
+ },
+ {
+  "pasal": "5",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Informasi Elektronik dan/atau Dokumen Elektronik dan/atau hasil cetaknya merupakan alat bukti hukum yang sah.",
+  "id": "P5-1@2008"
+ },
+ {
+  "pasal": "5",
+  "ayat": "1",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Informasi Elektronik dan/atau Dokumen Elektronik dan/atau hasil cetaknya merupakan alat bukti hukum yang sah.",
+  "id": "P5-1@2024"
+ },
+ {
+  "pasal": "5",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Informasi Elektronik dan/atau Dokumen Elektronik dan/atau hasil cetaknya sebagaimana dimaksud pada ayat (1) merupakan perluasan dari alat bukti yang sah sesuai dengan Hukum Acara yang berlaku di Indonesia.",
+  "id": "P5-2@2008"
+ },
+ {
+  "pasal": "5",
+  "ayat": "2",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Informasi Elektronik dan/atau Dokumen Elektronik dan/atau hasil cetaknya sebagaimana dimaksud pada ayat (1) merupakan perluasan dari alat bukti yang sah sesuai dengan Hukum Acara yang berlaku di Indonesia.",
+  "id": "P5-2@2024"
+ },
+ {
+  "pasal": "5",
+  "ayat": "3",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Informasi Elektronik dan/atau Dokumen Elektronik dinyatakan sah apabila menggunakan Sistem Elektronik sesuai dengan ketentuan yang diatur dalam Undang-Undang ini.",
+  "id": "P5-3@2008"
+ },
+ {
+  "pasal": "5",
+  "ayat": "3",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Informasi Elektronik dan/atau Dokumen Elektronik dinyatakan sah apabila menggunakan Sistem Elektronik sesuai dengan ketentuan yang diatur dalam Undang-Undang ini.",
+  "id": "P5-3@2024"
+ },
+ {
+  "pasal": "5",
+  "ayat": "4",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Ketentuan mengenai Informasi Elektronik dan/atau Dokumen Elektronik sebagaimana dimaksud pada ayat (1) tidak berlaku untuk: a. surat yang menurut Undang-Undang harus dibuat dalam bentuk tertulis; dan b. surat beserta dokumennya yang menurut Undang-Undang harus dibuat dalam bentuk akta notaril atau akta yang dibuat oleh pejabat pembuat akta.",
+  "id": "P5-4@2008"
+ },
+ {
+  "pasal": "5",
+  "ayat": "4",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Ketentuan mengenai Informasi Elektronik dan/atau Dokumen Elektronik sebagaimana dimaksud pada ayat (1) tidak berlaku dalam hal diatur lain dalam Undang-Undang.",
+  "id": "P5-4@2024"
+ },
+ {
+  "pasal": "6",
+  "ayat": "",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Dalam hal terdapat ketentuan lain selain yang diatur dalam Pasal 5 ayat (4) yang mensyaratkan bahwa suatu informasi harus berbentuk tertulis atau asli, Informasi Elektronik dan/atau Dokumen Elektronik dianggap sah sepanjang informasi yang tercantum di dalamnya dapat diakses, ditampilkan, dijamin keutuhannya, dan dapat dipertanggungjawabkan sehingga menerangkan suatu keadaan.",
+  "id": "P6@2008"
+ },
+ {
+  "pasal": "7",
+  "ayat": "",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang menyatakan hak, memperkuat hak yang telah ada, atau menolak hak Orang lain berdasarkan adanya Informasi Elektronik dan/atau Dokumen Elektronik harus memastikan bahwa Informasi Elektronik dan/atau Dokumen Elektronik yang ada padanya berasal dari Sistem Elektronik yang memenuhi syarat berdasarkan Peraturan Perundang-undangan.",
+  "id": "P7@2008"
+ },
+ {
+  "pasal": "8",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Kecuali diperjanjikan lain, waktu pengiriman suatu Informasi Elektronik dan/atau Dokumen Elektronik ditentukan pada saat Informasi Elektronik dan/atau Dokumen Elektronik telah dikirim dengan alamat yang benar oleh Pengirim ke suatu Sistem Elektronik yang ditunjuk atau dipergunakan Penerima dan telah memasuki Sistem Elektronik yang berada di luar kendali Pengirim.",
+  "id": "P8-1@2008"
+ },
+ {
+  "pasal": "8",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Kecuali diperjanjikan lain, waktu penerimaan suatu Informasi Elektronik dan/atau Dokumen Elektronik ditentukan pada saat Informasi Elektronik dan/atau Dokumen Elektronik memasuki Sistem Elektronik di bawah kendali Penerima yang berhak.",
+  "id": "P8-2@2008"
+ },
+ {
+  "pasal": "8",
+  "ayat": "3",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Dalam hal Penerima telah menunjuk suatu Sistem Elektronik tertentu untuk menerima Informasi Elektronik, penerimaan terjadi pada saat Informasi Elektronik dan/atau Dokumen Elektronik memasuki Sistem Elektronik yang ditunjuk.",
+  "id": "P8-3@2008"
+ },
+ {
+  "pasal": "8",
+  "ayat": "4",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Dalam hal terdapat dua atau lebih sistem informasi yang digunakan dalam pengiriman atau penerimaan Informasi Elektronik dan/atau Dokumen Elektronik, maka: a. waktu pengiriman adalah ke tika Informasi Elektronik dan/atau Dokumen Elektronik memasuki sistem informasi pertama yang berada di luar kendali Pengirim; b. waktu penerimaan adalah ketika Informasi Elektronik dan/atau Dokumen Elektronik memasuki sistem informasi terakhir yang berada di bawah kendali Penerima.",
+  "id": "P8-4@2008"
+ },
+ {
+  "pasal": "9",
+  "ayat": "",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Pelaku usaha yang menawarkan produk melalui Sistem Elektronik harus menyediakan informasi yang lengkap dan benar berkaitan dengan syarat kontrak, produsen, dan produk yang ditawarkan.",
+  "id": "P9@2008"
+ },
+ {
+  "pasal": "10",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap pelaku usaha yang menyelenggarakan Transaksi Elektronik dapat disertifikasi oleh Lembaga Sertifikasi Keandalan.",
+  "id": "P10-1@2008"
+ },
+ {
+  "pasal": "10",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Ketentuan mengenai pembentukan Lembaga Sertifikasi Keandalan sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah.",
+  "id": "P10-2@2008"
+ },
+ {
+  "pasal": "11",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Tanda Tangan Elektronik memiliki kekuatan hukum dan akibat hukum yang sah selama memenuhi persyaratan sebagai berikut: a. data pembuatan Tanda Tangan Elektronik terkait hanya kepada Penanda Tangan; b. data pembuatan Tanda Tangan Elektronik pada saat proses penandatanganan elektronik hanya berada dalam kuasa Penanda Tangan; c. segala perubahan terhadap Tanda Tangan Elektronik yang terjadi setelah waktu penandatanganan dapat diketahui; d. segala perubahan terhadap Informasi Elektronik yang terkait dengan Tanda Tangan Elektronik tersebut setelah waktu penandatanganan dapat diketahui; e. terdapat cara tertentu yang dipakai untuk mengidentifikasi siapa Penandatangannya; dan f. terdapat cara tertentu untuk menunjukkan bahwa Penanda Tangan telah memberikan persetujuan terhadap Informasi Elektronik yang terkait.",
+  "id": "P11-1@2008"
+ },
+ {
+  "pasal": "11",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Ketentuan lebih lanjut tentang Tanda Tangan Elektronik sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah.",
+  "id": "P11-2@2008"
+ },
+ {
+  "pasal": "12",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang terlibat dalam Tanda Tangan Elektronik berkewajiban memberikan pengamanan atas Tanda Tangan Elektronik yang digunakannya.",
+  "id": "P12-1@2008"
+ },
+ {
+  "pasal": "12",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Pengamanan Tanda Tangan Elektronik sebagaimana dimaksud pada ayat (1) sekurang-kurangnya meliputi: a. sistem tidak dapat diakses oleh Orang lain yang tidak berhak; b. Penanda Tangan harus menerapkan prinsip kehati-hatian untuk menghindari penggunaan secara tidak sah terhadap data terkait pembuatan Tanda Tangan Elektronik; c. Penanda Tangan harus tanpa menunda-nunda, menggunakan cara yang dianjurkan oleh penyelenggara Tanda Tangan Elektronik ataupun cara lain yang layak dan sepatutnya harus segera memberitahukan kepada seseorang yang oleh Penanda Tangan dianggap memercayai Tanda Tangan Elektronik atau kepada pihak pendukung layanan Tanda Tangan Elektronik jika: 1. Penanda Tangan mengetahui bahwa data pembuatan Tanda Tangan Elektronik telah dibobol; atau 2. keadaan yang diketahui oleh Penanda Tangan dapat menimbulkan risiko yang berarti, kemungkinan akibat bobolnya data pembuatan Tanda Tangan Elektronik; dan d. dalam hal Sertifikat Elektronik digunakan untuk mendukung Tanda Tangan Elektronik, Penanda Tangan harus memastikan kebenaran dan keutuhan semua informasi yang terkait dengan Sertifikat Elektronik tersebut.",
+  "id": "P12-2@2008"
+ },
+ {
+  "pasal": "12",
+  "ayat": "3",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang melakukan pelanggaran ketentuan sebagaimana dimaksud pada ayat (1) , bertanggung jawab atas segala kerugian dan konsekuensi hukum yang timbul.",
+  "id": "P12-3@2008"
+ },
+ {
+  "pasal": "13",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Setiap Orang berhak menggunakan jasa Penyelenggara Sertifikasi Elektronik untuk pembuatan Tanda Tangan Elektronik.",
+  "id": "P13-1@2008"
+ },
+ {
+  "pasal": "13",
+  "ayat": "1",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang berhak menggunakan Jasa Penyelenggara Sertifikasi Elektronik untuk pembuatan Tanda Tangan Elektronik.",
+  "id": "P13-1@2024"
+ },
+ {
+  "pasal": "13",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Penyelenggara Sertifikasi Elektronik harus memastikan keterkaitan suatu Tanda Tangan Elektronik dengan pemiliknya.",
+  "id": "P13-2@2008"
+ },
+ {
+  "pasal": "13",
+  "ayat": "2",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Penyelenggara Sertifikasi Elektronik harus memastikan keterkaitan suatu Tanda Tangan Elektronik dengan pemiliknya.",
+  "id": "P13-2@2024"
+ },
+ {
+  "pasal": "13",
+  "ayat": "3",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Penyelenggara Sertifikasi Elektronik terdiri atas: a. Penyelenggara Sertifikasi Elektronik Indonesia; dan b. Penyelenggara Sertifikasi Elektronik asing.",
+  "id": "P13-3@2008"
+ },
+ {
+  "pasal": "13",
+  "ayat": "3",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Penyelenggara Sertifikasi Elektronik yang beroperasi di Indonesia harus berbadan hukum Indonesia dan berdomisili di Indonesia.",
+  "id": "P13-3@2024"
+ },
+ {
+  "pasal": "13",
+  "ayat": "4",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Penyelenggara Sertifikasi Elektronik Indonesia berbadan hukum Indonesia dan berdomisili di Indonesia.",
+  "id": "P13-4@2008"
+ },
+ {
+  "pasal": "13",
+  "ayat": "4",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Ketentuan sebagaimana dimaksud pada ayat (3) dikecualikan dalam hal penyelenggaraan layanan yang menggunakan Sertifikat Elektronik belum tersedia di Indonesia.",
+  "id": "P13-4@2024"
+ },
+ {
+  "pasal": "13",
+  "ayat": "5",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Penyelenggara Sertifikasi Elektronik asing yang beroperasi di Indonesia harus terdaftar di Indonesia.",
+  "id": "P13-5@2008"
+ },
+ {
+  "pasal": "13",
+  "ayat": "5",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Pengakuan timbal balik (mutual recognition) untuk mengenali Sertifikat Elektronik antarnegara didasarkan pada perjanjian kerja sama.",
+  "id": "P13-5@2024"
+ },
+ {
+  "pasal": "13",
+  "ayat": "6",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Ketentuan lebih lanjut mengenai Penyelenggara Sertifikasi Elektronik sebagaimana dimaksud pada ayat (3) diatur dengan Peraturan Pemerintah.",
+  "id": "P13-6@2008"
+ },
+ {
+  "pasal": "13",
+  "ayat": "6",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Ketentuan lebih lanjut mengenai Penyelenggara Sertifikasi Elektronik sebagaimana dimaksud pada ayat (3), ayat (4), dan ayat (5) diatur dalam Peraturan Pemerintah.",
+  "id": "P13-6@2024"
+ },
+ {
+  "pasal": "13A",
+  "ayat": "1",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Penyelenggara Sertifikasi Elektronik dapat menyelenggarakan layanan berupa: a. Tanda Tangan Elektronik; b. segel elektronik; c. penanda waktu elektronik; d. layanan pengiriman elektronik tercatat; e. autentikasi situs web; f. preservasi Tanda Tangan Elektronik dan/atau segel elektronik; g. identitas digital; dan/atau h. layanan lain yang menggunakan Sertifikat Elektronik.",
+  "id": "P13A-1@2024"
+ },
+ {
+  "pasal": "13A",
+  "ayat": "2",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Ketentuan lebih lanjut mengenai penyelenggaraan layanan sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Pemerintah.",
+  "id": "P13A-2@2024"
+ },
+ {
+  "pasal": "14",
+  "ayat": "",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Penyelenggara Sertifikasi Elektronik sebagaimana dimaksud dalam Pasal 13 ayat (1) sampai dengan ayat (5) harus menyediakan informasi yang akura t, jelas, dan pasti kepada setiap pengguna jasa, yang meliputi: a. metode yang digunakan untuk mengidentifikasi Penanda Tangan; b. hal yang dapat digunakan untuk mengetahui data diri pembuat Tanda Tangan Elektronik; dan c. hal yang dapat digunakan untuk menunjukkan keberlakuan dan keamanan Tanda Tangan Elektronik.",
+  "id": "P14@2008"
+ },
+ {
+  "pasal": "15",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Penyelenggara Sistem Elektronik harus menyelenggarakan Sistem Elektronik secara andal dan aman serta bertanggung jawab terhadap beroperasinya Sistem Elektronik sebagaimana mestinya.",
+  "id": "P15-1@2008"
+ },
+ {
+  "pasal": "15",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Penyelenggara Sistem Elektronik bertanggung jawab terhadap Penyelenggaraan Sistem Elektroniknya.",
+  "id": "P15-2@2008"
+ },
+ {
+  "pasal": "15",
+  "ayat": "3",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Ketentuan sebagaimana dimaksud pada ayat (2) tidak berlaku dalam hal dapat dibuktikan terjadinya keadaan memaksa, kesalahan, dan/atau kelalaian pihak pengguna Sistem Elektronik.",
+  "id": "P15-3@2008"
+ },
+ {
+  "pasal": "16",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Sepanjang tidak ditentukan lain oleh undang-undang tersendiri, setiap Penyelenggara Sistem Elektronik wajib mengoperasikan Sistem Elektronik yang memenuhi persyaratan minimum sebagai berikut: a. dapat menampilkan kembali Informasi Elektronik dan/atau Dokumen Elektronik secara utuh sesuai dengan masa retensi yang ditetapkan dengan Peraturan Perundang-undangan; b. dapat melindungi ketersediaan, keutuhan, keotentikan, kerahasiaan, dan keteraksesan Informasi Elektronik dalam Penyelenggaraan Sistem Elektronik tersebut; c. dapat beroperasi sesuai dengan prosedur atau petunjuk dalam Penyelenggaraan Sistem Elektronik tersebut; d. dilengkapi dengan prosedur atau petunjuk yang diumumkan dengan bahasa, informasi, atau simbol yang dapat dipahami oleh pihak yang bersangkutan dengan Penyelenggaraan Sistem Elektronik tersebut; dan e. memiliki mekanisme yang berkelanjutan untuk menjaga kebaruan, kejelasan, dan kebertanggungjawaban prosedur atau petunjuk.",
+  "id": "P16-1@2008"
+ },
+ {
+  "pasal": "16",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Ketentuan lebih lanjut tentang Penyelenggaraan Sistem Elektronik sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah.",
+  "id": "P16-2@2008"
+ },
+ {
+  "pasal": "16A",
+  "ayat": "1",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Penyelenggara Sistem Elektronik wajib memberikan pelindungan bagi anak yang menggunakan atau mengakses Sistem Elektronik.",
+  "id": "P16A-1@2024"
+ },
+ {
+  "pasal": "16A",
+  "ayat": "2",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Pelindungan sebagaimana dimaksud pada ayat (1) meliputi pelindungan terhadap hak anak sebagaimana dimaksud dalam peraturan perundang-undangan mengenai penggunaan produk, layanan, dan fitur yang dikembangkan dan diselenggarakan oleh Penyelenggara Sistem Elektronik.",
+  "id": "P16A-2@2024"
+ },
+ {
+  "pasal": "16A",
+  "ayat": "3",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Dalam memberikan produk, layanan, dan fitur bagi anak, Penyelenggara Sistem Elektronik wajib menerapkan teknologi dan langkah teknis operasional untuk memberikan pelindungan sebagaimana dimaksud pada ayat (1) dari tahap pengembangan sampai dengan tahap Penyelenggaraan Sistem Elektronik.",
+  "id": "P16A-3@2024"
+ },
+ {
+  "pasal": "16A",
+  "ayat": "4",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Dalam memberikan pelindungan sebagaimana dimaksud pada ayat (1), Penyelenggara Sistem Elektronik wajib menyediakan: a. informasi mengenai batasan minimum usia anak yang dapat menggunakan produk atau layanannya; b. mekanisme verifikasi pengguna anak; dan c. mekanisme pelaporan penyalahgunaan produk, layanan, dan fitur yang melanggar atau berpotensi melanggar hak anak.",
+  "id": "P16A-4@2024"
+ },
+ {
+  "pasal": "16A",
+  "ayat": "5",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Ketentuan lebih lanjut mengenai pelindungan sebagaimana dimaksud pada ayat (1) sampai dengan ayat (4) diatur dalam Peraturan Pemerintah.",
+  "id": "P16A-5@2024"
+ },
+ {
+  "pasal": "16B",
+  "ayat": "1",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Pelanggaran terhadap ketentuan sebagaimana dimaksud dalam Pasal 16A dikenai sanksi administratif.",
+  "id": "P16B-1@2024"
+ },
+ {
+  "pasal": "16B",
+  "ayat": "2",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Sanksi administratif sebagaimana dimaksud pada ayat (1) dapat berupa: a. teguran tertulis; b. denda administratif; c. penghentian sementara; dan/atau d. pemutusan Akses.",
+  "id": "P16B-2@2024"
+ },
+ {
+  "pasal": "16B",
+  "ayat": "3",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Ketentuan lebih lanjut mengenai pengenaan sanksi administratif sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dalam Peraturan Pemerintah.",
+  "id": "P16B-3@2024"
+ },
+ {
+  "pasal": "17",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Penyelenggaraan Transaksi Elektronik dapat dilakukan dalam lingkup publik ataupun privat.",
+  "id": "P17-1@2008"
+ },
+ {
+  "pasal": "17",
+  "ayat": "1",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Penyelenggaraan Transaksi Elektronik dapat dilakukan dalam lingkup publik atau privat.",
+  "id": "P17-1@2024"
+ },
+ {
+  "pasal": "17",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Para pihak yang melakukan Transaksi Elektronik sebagaimana dimaksud pada ayat (1) wajib beriktikad baik dalam melakukan interaksi dan/atau pertukaran Informasi Elektronik dan/atau Dokumen Elektronik selama transaksi berlangsung.",
+  "id": "P17-2@2008"
+ },
+ {
+  "pasal": "17",
+  "ayat": "2",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Para pihak yang melakukan Transaksi Elektronik sebagaimana dimaksud pada ayat (1) wajib beriktikad baik dalam melakukan interaksi dan/atau pertukaran Informasi Elektronik dan/atau Dokumen Elektronik selama transaksi berlangsung.",
+  "id": "P17-2@2024"
+ },
+ {
+  "pasal": "17",
+  "ayat": "2a",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Transaksi Elektronik yang memiliki risiko tinggi bagi para pihak menggunakan Tanda Tangan Elektronik yang diamankan dengan Sertifikat Elektronik.",
+  "id": "P17-2a@2024"
+ },
+ {
+  "pasal": "17",
+  "ayat": "3",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Ketentuan lebih lanjut mengenai penyelenggaraan Transaksi Elektronik sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah.",
+  "id": "P17-3@2008"
+ },
+ {
+  "pasal": "17",
+  "ayat": "3",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Ketentuan lebih lanjut mengenai penyelenggaraan Transaksi Elektronik sebagaimana dimaksud pada ayat (1), ayat (2), dan ayat (2a) diatur dalam Peraturan Pemerintah.",
+  "id": "P17-3@2024"
+ },
+ {
+  "pasal": "18",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Transaksi Elektronik yang dituangkan ke dalam Kontrak Elektronik mengikat para pihak.",
+  "id": "P18-1@2008"
+ },
+ {
+  "pasal": "18",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Para pihak memiliki kewenangan untuk memilih hukum yang berlaku bagi Transaksi Elektronik internasional yang dibuatnya.",
+  "id": "P18-2@2008"
+ },
+ {
+  "pasal": "18",
+  "ayat": "3",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Jika para pihak tidak melakukan pilihan hukum dalam Transaksi Elektronik internasional, hukum yang berlaku didasarkan pada asas Hukum Perdata Internasional.",
+  "id": "P18-3@2008"
+ },
+ {
+  "pasal": "18",
+  "ayat": "4",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Para pihak memiliki kewenangan untuk menetapkan forum pengadilan, arbitrase, atau lembaga penyelesaian sengketa alternatif lainnya yang berwenang menangani sengketa yang mungkin timbul dari Transaksi Elektronik internasional yang dibuatnya.",
+  "id": "P18-4@2008"
+ },
+ {
+  "pasal": "18",
+  "ayat": "5",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Jika para pihak tidak melakukan pilihan forum sebagaimana dimaksud pada ayat (4), penetapan kewenangan pengadilan, arbitrase, atau lembaga penyelesaian sengketa alternatif lainnya yang berwenang menangani sengketa yang mungkin timbul dari transaksi tersebut, didasarkan pada asas Hukum Perdata Internasional.",
+  "id": "P18-5@2008"
+ },
+ {
+  "pasal": "18A",
+  "ayat": "1",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Kontrak Elektronik internasional yang menggunakan klausula baku yang dibuat oleh Penyelenggara Sistem Elektronik diatur dengan hukum Indonesia dalam hal: a. pengguna layanan Penyelenggara Sistem Elektronik sebagai salah satu pihak dalam Transaksi Elektronik berasal dari Indonesia dan memberikan persetujuannya dari atau dalam yurisdiksi Indonesia; b. tempat pelaksanaan kontrak ada di wilayah Indonesia; dan/atau c. Penyelenggara Sistem Elektronik memiliki tempat usaha atau melakukan kegiatan usaha di wilayah Indonesia.",
+  "id": "P18A-1@2024"
+ },
+ {
+  "pasal": "18A",
+  "ayat": "2",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Kontrak Elektronik sebagaimana dimaksud pada ayat (1) menggunakan bahasa yang sederhana, jelas, dan mudah dipahami, serta menjunjung prinsip iktikad baik dan transparansi.",
+  "id": "P18A-2@2024"
+ },
+ {
+  "pasal": "19",
+  "ayat": "",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Para pihak yang melakukan Transaksi Elektronik harus menggunakan Sistem Elektronik yang disepakati.",
+  "id": "P19@2008"
+ },
+ {
+  "pasal": "20",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Kecuali ditentukan lain oleh para pihak, Transaksi Elektronik terjadi pada saat penawaran transaksi yang dikirim Pengirim telah diterima dan disetujui Penerima.",
+  "id": "P20-1@2008"
+ },
+ {
+  "pasal": "20",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Persetujuan atas penawaran Transaksi Elektronik sebagaimana dimaksud pada ayat (1) harus dilakukan dengan pernyataan penerimaan secara elektronik.",
+  "id": "P20-2@2008"
+ },
+ {
+  "pasal": "21",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Pengirim atau Penerima dapat melakukan Transaksi Elektronik sendiri, melalui pihak yang dikuasakan olehnya, atau melalui Agen Elektronik.",
+  "id": "P21-1@2008"
+ },
+ {
+  "pasal": "21",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Pihak yang bertanggung jawab atas segala akibat hukum dalam pelaksanaan Transaksi Elektronik sebagaimana dimaksud pada ayat (1) diatur sebagai berikut: a. jika dilakukan sendiri, segala akibat hukum dalam pelaksanaan Transaksi Elektronik menjadi tanggung jawab para pihak yang bertransaksi; b. jika dilakukan melalui pember ian kuasa, segala akibat hukum dalam pelaksanaan Transaksi Elektronik menjadi tanggung jawab pemberi kuasa; atau c. jika dilakukan melalui Agen Elektronik, segala akibat hukum dalam pelaksanaan Transaksi Elektronik menjadi tanggung jawab penyelenggara Agen Elektronik.",
+  "id": "P21-2@2008"
+ },
+ {
+  "pasal": "21",
+  "ayat": "3",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Jika kerugian Transaksi Elektronik disebabkan gagal beroperasinya Agen Elektronik akibat tindakan pihak ketiga secara langsung terhadap Sistem Elektronik, segala akibat hukum menjadi tanggung jawab penyelenggara Agen Elektronik.",
+  "id": "P21-3@2008"
+ },
+ {
+  "pasal": "21",
+  "ayat": "4",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Jika kerugian Transaksi Elektronik disebabkan gagal beroperasinya Agen Elektronik akibat kelalaian pihak pengguna jasa layanan, segala akibat hukum menjadi tanggung jawab pengguna jasa layanan.",
+  "id": "P21-4@2008"
+ },
+ {
+  "pasal": "21",
+  "ayat": "5",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Ketentuan sebagaimana dimaksud pada ayat (2) tidak berlaku dalam hal dapat dibuktikan terjadinya keadaan memaksa, kesalahan, dan/atau kelalaian pihak pengguna Sistem Elektronik.",
+  "id": "P21-5@2008"
+ },
+ {
+  "pasal": "22",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Penyelenggara Agen Elektronik tertentu harus menyediakan fitur pada Agen Elektronik yang dioperasikannya yang memungkinkan penggunanya melakukan perubahan informasi yang masih dalam proses transaksi.",
+  "id": "P22-1@2008"
+ },
+ {
+  "pasal": "22",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Ketentuan lebih lanjut mengenai penyelenggara Agen Elektronik tertentu sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah.",
+  "id": "P22-2@2008"
+ },
+ {
+  "pasal": "23",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap penyelenggara negara, Orang, Badan Usaha, dan/atau masyarakat berhak memiliki Nama Domain berdasarkan prinsip pendaftar pertama.",
+  "id": "P23-1@2008"
+ },
+ {
+  "pasal": "23",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Pemilikan dan penggunaan Nama Domain sebagaimana dimaksud pada ayat (1) harus didasarkan pada iktikad baik, tidak melanggar prinsip persaingan usaha secara sehat, dan tidak melanggar hak Orang lain.",
+  "id": "P23-2@2008"
+ },
+ {
+  "pasal": "23",
+  "ayat": "3",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap penyelenggara negara, Orang, Badan Usaha, atau masyarakat yang dirugikan karena penggunaan Nama Domain secara tanpa hak oleh Orang lain, berhak mengajukan gugatan pembatalan Nama Domain dimaksud.",
+  "id": "P23-3@2008"
+ },
+ {
+  "pasal": "24",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Pengelola Nama Domain adalah Pemerintah dan/atau masyarakat.",
+  "id": "P24-1@2008"
+ },
+ {
+  "pasal": "24",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Dalam hal terjadi perselisihan pengelolaan Nama Domain oleh masyarakat, Pemerintah berhak mengambil alih sementara pengelolaan Nama Domain yang diperselisihkan.",
+  "id": "P24-2@2008"
+ },
+ {
+  "pasal": "24",
+  "ayat": "3",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Pengelola Nama Domain yang berada di luar wilayah Indonesia dan Nama Domain yang diregistrasinya diakui keberadaannya sepanjang tidak bertentangan dengan Peraturan Perundang-undangan.",
+  "id": "P24-3@2008"
+ },
+ {
+  "pasal": "24",
+  "ayat": "4",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Ketentuan lebih lanjut mengenai pengelolaan Nama Domain sebagaimana dimaksud pada ayat (1), ayat (2), dan ayat (3) diatur dengan Peraturan Pemerintah.",
+  "id": "P24-4@2008"
+ },
+ {
+  "pasal": "25",
+  "ayat": "",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Informasi Elektronik dan/atau Dokumen Elektronik yang disusun menjadi karya intelektual, situs internet, dan karya intelektual yang ada di dalamnya dilindungi sebagai Hak Kekayaan Intelektual berdasarkan ketentuan Peraturan Perundang-undangan.",
+  "id": "P25@2008"
+ },
+ {
+  "pasal": "26",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Kecuali ditentukan lain oleh Peraturan Perundang - undangan, penggunaan setiap informasi melalui media elektronik yang menyangkut data pribadi seseorang harus dilakukan atas persetujuan Orang yang bersangkutan.",
+  "id": "P26-1@2008"
+ },
+ {
+  "pasal": "26",
+  "ayat": "1",
+  "sumber": "UU 19/2016",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Kecuali ditentukan lain oleh peraturan perundang-undangan, penggunaan setiap informasi melalui media elektronik yang menyangkut data pribadi seseorang harus dilakukan atas persetujuan Orang yang bersangkutan.",
+  "id": "P26-1@2016"
+ },
+ {
+  "pasal": "26",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Setiap Orang yang dilanggar haknya sebagaimana dimaksud pada ayat (1) dapat mengajukan gugatan atas kerugian yang ditimbulkan berdasarkan Undang-Undang ini.",
+  "id": "P26-2@2008"
+ },
+ {
+  "pasal": "26",
+  "ayat": "2",
+  "sumber": "UU 19/2016",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang dilanggar haknya sebagaimana dimaksud pada ayat (1) dapat mengajukan gugatan atas kerugian yang ditimbulkan berdasarkan Undang-Undang ini.",
+  "id": "P26-2@2016"
+ },
+ {
+  "pasal": "26",
+  "ayat": "3",
+  "sumber": "UU 19/2016",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Penyelenggara Sistem Elektronik wajib menghapus Informasi Elektronik dan/atau Dokumen Elektronik yang tidak relevan yang berada di bawah kendalinya atas permintaan Orang yang bersangkutan berdasarkan penetapan pengadilan.",
+  "id": "P26-3@2016"
+ },
+ {
+  "pasal": "26",
+  "ayat": "4",
+  "sumber": "UU 19/2016",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Penyelenggara Sistem Elektronik wajib menyediakan mekanisme penghapusan Informasi Elektronik dan/atau Dokumen Elektronik yang sudah tidak relevan sesuai dengan ketentuan peraturan perundang-undangan.",
+  "id": "P26-4@2016"
+ },
+ {
+  "pasal": "26",
+  "ayat": "5",
+  "sumber": "UU 19/2016",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Ketentuan mengenai tata cara penghapusan Informasi Elektronik dan/atau Dokumen Elektronik sebagaimana dimaksud pada ayat (3) dan ayat (4) diatur dalam peraturan pemerintah.",
+  "id": "P26-5@2016"
+ },
+ {
+  "pasal": "27",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak mendistribusikan dan/atau mentransmisikan dan/atau membuat dapat diaksesnya Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan yang melanggar kesusilaan.",
+  "id": "P27-1@2008"
+ },
+ {
+  "pasal": "27",
+  "ayat": "1",
+  "sumber": "UU 1/2024",
+  "status": "berakhir_kuhp",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak menyiarkan, mempertunjukkan, mendistribusikan, mentransmisikan, dan/atau membuat dapat diaksesnya Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan yang melanggar kesusilaan untuk diketahui umum.",
+  "id": "P27-1@2024"
+ },
+ {
+  "pasal": "27",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak mendistribusikan dan/atau mentransmisikan dan/atau membuat dapat diaksesnya Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan perjudian.",
+  "id": "P27-2@2008"
+ },
+ {
+  "pasal": "27",
+  "ayat": "2",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak mendistribusikan, mentransmisikan, dan/atau membuat dapat diaksesnya Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan perjudian.",
+  "id": "P27-2@2024"
+ },
+ {
+  "pasal": "27",
+  "ayat": "3",
+  "sumber": "UU 11/2008",
+  "status": "dihapus",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak mendistribusikan dan/atau mentransmisikan dan/atau membuat dapat diaksesnya Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan penghinaan dan/atau pencemaran nama baik.",
+  "id": "P27-3@2008"
+ },
+ {
+  "pasal": "27",
+  "ayat": "4",
+  "sumber": "UU 11/2008",
+  "status": "dihapus",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak mendistribusikan dan/atau mentransmisikan dan/atau membuat dapat diaksesnya Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan pemerasan dan/atau pengancaman.",
+  "id": "P27-4@2008"
+ },
+ {
+  "pasal": "27A",
+  "ayat": "",
+  "sumber": "UU 1/2024",
+  "status": "berakhir_kuhp",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dengan sengaja menyerang kehormatan atau nama baik orang lain dengan cara menuduhkan suatu hal, dengan maksud supaya hal tersebut diketahui umum dalam bentuk Informasi Elektronik dan/atau Dokumen Elektronik yang dilakukan melalui Sistem Elektronik.",
+  "id": "P27A@2024"
+ },
+ {
+  "pasal": "27B",
+  "ayat": "1",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak mendistribusikan dan/atau mentransmisikan Informasi Elektronik dan/atau Dokumen Elektronik, dengan maksud untuk menguntungkan diri sendiri atau orang lain secara melawan hukum, memaksa orang dengan ancaman kekerasan untuk: a. memberikan suatu barang, yang sebagian atau seluruhnya milik orang tersebut atau milik orang lain; atau b. memberi utang, membuat pengakuan utang, atau menghapuskan piutang.",
+  "id": "P27B-1@2024"
+ },
+ {
+  "pasal": "27B",
+  "ayat": "2",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak mendistribusikan dan/atau mentransmisikan Informasi Elektronik dan/atau Dokumen Elektronik, dengan maksud untuk menguntungkan diri sendiri atau orang lain secara melawan hukum, dengan ancaman pencemaran atau dengan ancaman akan membuka rahasia, memaksa orang supaya: a. memberikan suatu barang yang sebagian atau seluruhnya milik orang tersebut atau milik orang lain; atau b. memberi utang, membuat pengakuan utang, atau menghapuskan piutang.",
+  "id": "P27B-2@2024"
+ },
+ {
+  "pasal": "28",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak menyebarkan berita bohong dan menyesatkan yang mengakibatkan kerugian konsumen dalam Transaksi Elektronik.",
+  "id": "P28-1@2008"
+ },
+ {
+  "pasal": "28",
+  "ayat": "1",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dengan sengaja mendistribusikan dan/atau mentransmisikan Informasi Elektronik dan/atau Dokumen Elektronik yang berisi pemberitahuan bohong atau informasi menyesatkan yang mengakibatkan kerugian materiel bagi konsumen dalam Transaksi Elektronik.",
+  "id": "P28-1@2024"
+ },
+ {
+  "pasal": "28",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak menyebarkan informasi yang ditujukan untuk menimbulkan rasa kebencian atau permusuhan individu dan/atau kelompok masyarakat tertentu berdasarkan atas suku, agama, ras, dan antargolongan (SARA).",
+  "id": "P28-2@2008"
+ },
+ {
+  "pasal": "28",
+  "ayat": "2",
+  "sumber": "UU 1/2024",
+  "status": "berakhir_kuhp",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak mendistribusikan dan/atau mentransmisikan Informasi Elektronik dan/atau Dokumen Elektronik yang sifatnya menghasut, mengajak, atau memengaruhi orang lain sehingga menimbulkan rasa kebencian atau permusuhan terhadap individu dan/atau kelompok masyarakat tertentu berdasarkan ras, kebangsaan, etnis, warna kulit, agama, kepercayaan, jenis kelamin, disabilitas mental, atau disabilitas fisik.",
+  "id": "P28-2@2024"
+ },
+ {
+  "pasal": "28",
+  "ayat": "3",
+  "sumber": "UU 1/2024",
+  "status": "berakhir_kuhp",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dengan sengaja menyebarkan Informasi Elektronik dan/atau Dokumen Elektronik yang diketahuinya memuat pemberitahuan bohong yang menimbulkan kerusuhan di masyarakat.",
+  "id": "P28-3@2024"
+ },
+ {
+  "pasal": "29",
+  "ayat": "",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak mengirimkan Informasi Elektronik dan/atau Dokumen Elektronik yang berisi ancaman kekerasan atau mena kut-nakuti yang ditujukan secara pribadi.",
+  "id": "P29@2008"
+ },
+ {
+  "pasal": "29",
+  "ayat": "",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak mengirimkan Informasi Elektronik dan/atau Dokumen Elektronik secara langsung kepada korban yang berisi ancaman kekerasan dan/atau menakut-nakuti.",
+  "id": "P29@2024"
+ },
+ {
+  "pasal": "30",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum mengakses Komputer dan/atau Sistem Elektronik milik Orang lain dengan cara apa pun.",
+  "id": "P30-1@2008"
+ },
+ {
+  "pasal": "30",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum mengakses Komputer dan/atau Sistem Elektronik dengan cara apa pun dengan tujuan untuk memperoleh Informasi Elektronik dan/atau Dokumen Elektronik.",
+  "id": "P30-2@2008"
+ },
+ {
+  "pasal": "30",
+  "ayat": "3",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum mengakses Komputer dan/atau Sistem Elektronik dengan cara apa pun dengan melanggar, menerobos, melampaui, atau menjebol sistem pengamanan.",
+  "id": "P30-3@2008"
+ },
+ {
+  "pasal": "31",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum melakukan intersepsi atau penyadapan atas Informasi Elektronik dan/atau Dokumen Elektronik dalam suatu Komputer dan/atau Sistem Elektronik tertentu milik Orang lain.",
+  "id": "P31-1@2008"
+ },
+ {
+  "pasal": "31",
+  "ayat": "1",
+  "sumber": "UU 19/2016",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum melakukan intersepsi atau penyadapan atas Informasi Elektronik dan/atau Dokumen Elektronik dalam suatu Komputer dan/atau Sistem Elektronik tertentu milik Orang lain.",
+  "id": "P31-1@2016"
+ },
+ {
+  "pasal": "31",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum melakukan intersepsi atas transmisi Informasi Elektronik dan/atau Dokumen Elektronik yang tidak bersifat publik dari, ke, dan di dalam suatu Komputer dan/atau Sistem Elektronik tertentu milik Orang lain, baik yang tidak menyebabkan perubahan apa pun maupun yang menyebabkan adanya perubahan, penghilangan, dan/atau penghentian Informasi Elektronik dan/atau Dokumen Elektronik yang sedang ditransmisikan.",
+  "id": "P31-2@2008"
+ },
+ {
+  "pasal": "31",
+  "ayat": "2",
+  "sumber": "UU 19/2016",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum melakukan intersepsi atas transmisi Informasi Elektronik dan/atau Dokumen Elektronik yang tidak bersifat publik dari, ke, dan di dalam suatu Komputer dan/atau Sistem Elektronik tertentu milik Orang lain, baik yang tidak menyebabkan perubahan apa pun maupun yang menyebabkan adanya perubahan, penghilangan, dan/atau penghentian Informasi Elektronik dan/atau Dokumen Elektronik yang sedang ditransmisikan.",
+  "id": "P31-2@2016"
+ },
+ {
+  "pasal": "31",
+  "ayat": "3",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Kecuali intersepsi sebagaimana dimaksud pada ayat (1) dan ayat (2) , intersepsi yang dilakukan dalam rangka penegakan hukum atas permintaan kepolisian, kejaksaan, dan/atau institusi penegak hukum lainnya yang ditetapkan berdasarkan undang-undang.",
+  "id": "P31-3@2008"
+ },
+ {
+  "pasal": "31",
+  "ayat": "3",
+  "sumber": "UU 19/2016",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Ketentuan sebagaimana dimaksud pada ayat (1) dan ayat (2) tidak berlaku terhadap intersepsi atau penyadapan yang dilakukan dalam rangka penegakan hukum atas permintaan kepolisian, kejaksaan, atau institusi lainnya yang kewenangannya ditetapkan berdasarkan undang-undang.",
+  "id": "P31-3@2016"
+ },
+ {
+  "pasal": "31",
+  "ayat": "4",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Ketentuan lebih lanjut mengenai tata cara intersepsi sebagaimana dimaksud pada ayat (3) diatur dengan Peraturan Pemerintah.",
+  "id": "P31-4@2008"
+ },
+ {
+  "pasal": "31",
+  "ayat": "4",
+  "sumber": "UU 19/2016",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Ketentuan lebih lanjut mengenai tata cara intersepsi sebagaimana dimaksud pada ayat (3) diatur dengan undang-undang.",
+  "id": "P31-4@2016"
+ },
+ {
+  "pasal": "32",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum dengan cara apa pun mengubah, menambah, mengurangi, melakukan transmisi, merusak, menghilangkan, memindahkan, menyembunyikan suatu Informasi Elektronik dan/atau Dokumen Elektronik milik Orang lain atau milik publik.",
+  "id": "P32-1@2008"
+ },
+ {
+  "pasal": "32",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum dengan cara apa pun memindahkan atau mentransfer Informasi Elektronik dan/atau Dokumen Elektronik kepada Sistem Elektronik Orang lain yang tidak berhak.",
+  "id": "P32-2@2008"
+ },
+ {
+  "pasal": "32",
+  "ayat": "3",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Terhadap perbuatan sebagaimana dimaksud pada ayat (1) yang mengakibatkan terbukanya suatu Informasi Elektronik dan/atau Dokumen Elektronik yang bersifat rahasia menjadi dapat diakses oleh publik dengan keutuhan data yang tidak sebagaimana mestinya.",
+  "id": "P32-3@2008"
+ },
+ {
+  "pasal": "33",
+  "ayat": "",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum melakukan tindakan apa pun yang berakibat terganggunya Sistem Elektronik dan/atau mengakibatkan Sistem Elektronik menjadi tidak bekerja sebagaimana mestinya.",
+  "id": "P33@2008"
+ },
+ {
+  "pasal": "34",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum memproduksi, menjual, mengadakan untuk digunakan, mengimpor, mendistribusikan, menyediakan, atau memiliki: a. perangkat keras atau perangkat lunak Komputer yang dirancang atau secara khusus dikembangkan untuk memfasilitasi perbuatan sebagaimana dimaksud dalam Pasal 27 sampai dengan Pasal 33; b. sandi lewat Komputer, Kode Akses, atau hal yang sejenis dengan itu yang ditujukan agar Sistem Elektronik menjadi dapat diakses dengan tujuan memfasilitasi perbuatan sebagaimana dimaksud dalam Pasal 27 sampai dengan Pasal 33.",
+  "id": "P34-1@2008"
+ },
+ {
+  "pasal": "34",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Tindakan sebagaimana dimaksud pada ayat (1) bukan tindak pidana jika ditujukan untuk melakukan kegiatan penelitian, pengujian Sistem Elektronik, untuk perlindungan Sistem Elektronik itu sendiri secara sah dan tidak melawan hukum.",
+  "id": "P34-2@2008"
+ },
+ {
+  "pasal": "35",
+  "ayat": "",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum melakukan manipulasi, penciptaan, perubahan, penghilangan, pengrusakan Informasi Elektronik dan/atau Dokumen Elektronik dengan tujuan agar Informasi Elektronik dan/atau Dokumen Elektronik tersebut dianggap seolah-olah data yang otentik.",
+  "id": "P35@2008"
+ },
+ {
+  "pasal": "36",
+  "ayat": "",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum melakukan perbuatan sebagaimana dimaksud dalam Pasal 27 sampai dengan Pasal 34 yang mengakibatkan kerugian bagi Orang lain.",
+  "id": "P36@2008"
+ },
+ {
+  "pasal": "36",
+  "ayat": "",
+  "sumber": "UU 1/2024",
+  "status": "berakhir_kuhp",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dengan sengaja dan tanpa hak melakukan perbuatan sebagaimana dimaksud dalam Pasal 30 sampai dengan Pasal 34 yang mengakibatkan kerugian materiel bagi Orang lain.",
+  "id": "P36@2024"
+ },
+ {
+  "pasal": "37",
+  "ayat": "",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dengan sengaja melakukan perbuatan yang dilarang sebagaimana dimaksud dalam Pasal 27 sampai dengan Pasal 36 di luar wilayah Indonesia terhadap Sistem Elektronik yang berada di wilayah yurisdiksi Indonesia.",
+  "id": "P37@2008"
+ },
+ {
+  "pasal": "38",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang dapat mengajukan gugatan terhadap pihak yang menyelenggarakan Sistem Elektronik dan/atau menggunakan Teknologi Informasi yang menimbulkan kerugian.",
+  "id": "P38-1@2008"
+ },
+ {
+  "pasal": "38",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Masyarakat dapat mengajukan gugatan secara perwakilan terhadap pihak yang menyelenggarakan Sistem Elektronik dan/atau menggunakan Teknologi Informasi yang berakibat merugikan masyarakat, sesuai dengan ketentuan Peraturan Perundang-undangan.",
+  "id": "P38-2@2008"
+ },
+ {
+  "pasal": "39",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Gugatan perdata dilakukan sesuai dengan ketentuan Peraturan Perundang-undangan.",
+  "id": "P39-1@2008"
+ },
+ {
+  "pasal": "39",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Selain penyelesaian gugatan perdata sebagaimana dimaksud pada ayat (1), para pihak dapat menyelesaikan sengketa melalui arbitrase, atau lembaga penyelesaian sengketa alternatif lainnya sesuai dengan ketentuan Peraturan Perundang-undangan.",
+  "id": "P39-2@2008"
+ },
+ {
+  "pasal": "40",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Pemerintah memfasilitasi pemanfaatan Teknologi Informasi dan Transaksi Elektronik sesuai dengan ketentuan Peraturan Perundang-undangan.",
+  "id": "P40-1@2008"
+ },
+ {
+  "pasal": "40",
+  "ayat": "1",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Pemerintah memfasilitasi pemanfaatan Teknologi Informasi dan Transaksi Elektronik sesuai dengan ketentuan peraturan perundang-undangan.",
+  "id": "P40-1@2016"
+ },
+ {
+  "pasal": "40",
+  "ayat": "1",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Pemerintah memfasilitasi pemanfaatan Teknologi Informasi dan Transaksi Elektronik sesuai dengan ketentuan peraturan perundang-undangan.",
+  "id": "P40-1@2024"
+ },
+ {
+  "pasal": "40",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Pemerintah melindungi kepentingan umum dari segala jenis gangguan sebagai akibat penyalahgunaan Informasi Elektronik dan Transaksi Elektronik yang mengganggu ketertiban umum, sesuai dengan ketentuan Peraturan Perundang-undangan.",
+  "id": "P40-2@2008"
+ },
+ {
+  "pasal": "40",
+  "ayat": "2",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Pemerintah melindungi kepentingan umum dari segala jenis gangguan sebagai akibat penyalahgunaan Informasi Elektronik dan Transaksi Elektronik yang mengganggu ketertiban umum, sesuai dengan ketentuan peraturan perundang-undangan.",
+  "id": "P40-2@2016"
+ },
+ {
+  "pasal": "40",
+  "ayat": "2",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Pemerintah melindungi kepentingan umum dari segala jenis gangguan sebagai akibat penyalahgunaan Informasi Elektronik dan Transaksi Elektronik yang mengganggu ketertiban umum, sesuai dengan ketentuan peraturan perundang-undangan.",
+  "id": "P40-2@2024"
+ },
+ {
+  "pasal": "40",
+  "ayat": "2a",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Pemerintah wajib melakukan pencegahan penyebarluasan dan penggunaan Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan yang dilarang sesuai dengan ketentuan peraturan perundang-undangan.",
+  "id": "P40-2a@2016"
+ },
+ {
+  "pasal": "40",
+  "ayat": "2a",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Pemerintah wajib melakukan pencegahan penyebarluasan dan penggunaan Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan yang dilarang sesuai dengan ketentuan peraturan perundang-undangan.",
+  "id": "P40-2a@2024"
+ },
+ {
+  "pasal": "40",
+  "ayat": "2b",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Dalam melakukan pencegahan sebagaimana dimaksud pada ayat (2a), Pemerintah berwenang melakukan pemutusan akses dan/atau memerintahkan kepada Penyelenggara Sistem Elektronik untuk melakukan pemutusan akses terhadap Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan yang melanggar hukum.",
+  "id": "P40-2b@2016"
+ },
+ {
+  "pasal": "40",
+  "ayat": "2b",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Dalam melakukan pencegahan sebagaimana dimaksud pada ayat (2a), Pemerintah berwenang melakukan pemutusan Akses dan/atau memerintahkan kepada Penyelenggara Sistem Elektronik untuk melakukan pemutusan Akses terhadap Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan yang melanggar hukum.",
+  "id": "P40-2b@2024"
+ },
+ {
+  "pasal": "40",
+  "ayat": "2c",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Perintah kepada Penyelenggara Sistem Elektronik sebagaimana dimaksud pada ayat (2b) berupa pemutusan Akses dan/atau moderasi konten secara mandiri terhadap Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan pornografi, perjudian, atau muatan lain sebagaimana dimaksud dalam ketentuan peraturan perundang-undangan sepanjang dimungkinkan secara teknologi.",
+  "id": "P40-2c@2024"
+ },
+ {
+  "pasal": "40",
+  "ayat": "2d",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Dalam melakukan pencegahan sebagaimana dimaksud pada ayat (2a), Pemerintah berwenang memerintahkan kepada Penyelenggara Sistem Elektronik untuk melakukan moderasi konten terhadap Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan berbahaya bagi keselamatan nyawa atau kesehatan individu atau masyarakat.",
+  "id": "P40-2d@2024"
+ },
+ {
+  "pasal": "40",
+  "ayat": "3",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Pemerintah menetapkan instansi atau institusi yang memiliki data elektronik strategis yang wajib dilindungi.",
+  "id": "P40-3@2008"
+ },
+ {
+  "pasal": "40",
+  "ayat": "3",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Pemerintah menetapkan instansi atau institusi yang memiliki data elektronik strategis yang wajib dilindungi.",
+  "id": "P40-3@2016"
+ },
+ {
+  "pasal": "40",
+  "ayat": "3",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Pemerintah menetapkan instansi atau institusi yang memiliki data elektronik strategis yang wajib dilindungi.",
+  "id": "P40-3@2024"
+ },
+ {
+  "pasal": "40",
+  "ayat": "4",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Instansi atau institusi sebagaimana dimaksud pada ayat (3) harus membuat Dokumen Elektronik dan rekam cadang elektroniknya serta menghubungkannya ke pusat data tertentu untuk kepentingan pengamanan data.",
+  "id": "P40-4@2008"
+ },
+ {
+  "pasal": "40",
+  "ayat": "4",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Instansi atau institusi sebagaimana dimaksud pada ayat (3) harus membuat Dokumen Elektronik dan rekam cadang elektroniknya serta menghubungkannya ke pusat data tertentu untuk kepentingan pengamanan data.",
+  "id": "P40-4@2016"
+ },
+ {
+  "pasal": "40",
+  "ayat": "4",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Instansi atau institusi sebagaimana dimaksud pada ayat (3) harus membuat Dokumen Elektronik dan rekam cadang elektroniknya serta menghubungkannya ke pusat data tertentu untuk kepentingan pengamanan data.",
+  "id": "P40-4@2024"
+ },
+ {
+  "pasal": "40",
+  "ayat": "5",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Instansi atau institusi lain selain diatur pada ayat (3) membuat Dokumen Elektronik dan rekam cadang elektroniknya sesuai dengan keperluan perlindungan data yang dimilikinya.",
+  "id": "P40-5@2008"
+ },
+ {
+  "pasal": "40",
+  "ayat": "5",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Instansi atau institusi lain selain diatur pada ayat (3) membuat Dokumen Elektronik dan rekam cadang elektroniknya sesuai dengan keperluan perlindungan data yang dimilikinya.",
+  "id": "P40-5@2016"
+ },
+ {
+  "pasal": "40",
+  "ayat": "5",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Instansi atau institusi lain selain diatur pada ayat (3) membuat Dokumen Elektronik dan rekam cadang elektroniknya sesuai dengan keperluan pelindungan data yang dimilikinya.",
+  "id": "P40-5@2024"
+ },
+ {
+  "pasal": "40",
+  "ayat": "6",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Ketentuan lebih lanjut mengenai peran Pemerintah sebagaimana dimaksud pada ayat (1), ayat (2), dan ayat (3) diatur dengan Peraturan Pemerintah.",
+  "id": "P40-6@2008"
+ },
+ {
+  "pasal": "40",
+  "ayat": "6",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Ketentuan lebih lanjut mengenai peran Pemerintah sebagaimana dimaksud pada ayat (1), ayat (2), ayat (2a), ayat (2b), dan ayat (3) diatur dalam peraturan pemerintah.",
+  "id": "P40-6@2016"
+ },
+ {
+  "pasal": "40",
+  "ayat": "6",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Ketentuan lebih lanjut mengenai peran Pemerintah sebagaimana dimaksud pada ayat (1), ayat (2), ayat (2a), ayat (2b), ayat (2c), ayat (2d), dan ayat (3) diatur dalam Peraturan Pemerintah.",
+  "id": "P40-6@2024"
+ },
+ {
+  "pasal": "40A",
+  "ayat": "1",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Pemerintah bertanggung jawab dalam mendorong terciptanya ekosistem digital yang adil, akuntabel, aman, dan inovatif.",
+  "id": "P40A-1@2024"
+ },
+ {
+  "pasal": "40A",
+  "ayat": "2",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Dalam rangka melaksanakan tanggung jawab sebagaimana dimaksud pada ayat (1), Pemerintah berwenang memerintahkan Penyelenggara Sistem Elektronik untuk melakukan penyesuaian pada Sistem Elektronik dan/atau melakukan tindakan tertentu.",
+  "id": "P40A-2@2024"
+ },
+ {
+  "pasal": "40A",
+  "ayat": "3",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Penyelenggara Sistem Elektronik wajib melaksanakan perintah sebagaimana dimaksud pada ayat (2).",
+  "id": "P40A-3@2024"
+ },
+ {
+  "pasal": "40A",
+  "ayat": "4",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Dalam hal Penyelenggara Sistem Elektronik melanggar kewajiban sebagaimana dimaksud pada ayat (3), Penyelenggara Sistem Elektronik dikenai sanksi administratif.",
+  "id": "P40A-4@2024"
+ },
+ {
+  "pasal": "40A",
+  "ayat": "5",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Sanksi administratif sebagaimana dimaksud pada ayat (4) dapat berupa: a. teguran tertulis; b. denda administratif; c. penghentian sementara; dan/atau d. pemutusan Akses.",
+  "id": "P40A-5@2024"
+ },
+ {
+  "pasal": "40A",
+  "ayat": "6",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Ketentuan lebih lanjut mengenai tanggung jawab Pemerintah sebagaimana dimaksud pada ayat (1), wewenang Pemerintah sebagaimana dimaksud pada ayat (2), kewajiban Penyelenggara Sistem Elektronik sebagaimana dimaksud pada ayat (3), dan pengenaan sanksi administratif sebagaimana dimaksud pada ayat (4) dan ayat (5) diatur dalam Peraturan Pemerintah.",
+  "id": "P40A-6@2024"
+ },
+ {
+  "pasal": "41",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Masyarakat dapat berperan meningkatkan pemanfaatan Teknologi Informasi melalui penggunaan dan Penyelenggaraan Sistem Elektronik dan Transaksi Elektronik sesuai dengan ketentuan Undang-Undang ini.",
+  "id": "P41-1@2008"
+ },
+ {
+  "pasal": "41",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Peran masyarakat sebagaimana dimaksud pada ayat (1) dapat diselenggarakan melalui lembaga yang dibentuk oleh masyarakat.",
+  "id": "P41-2@2008"
+ },
+ {
+  "pasal": "41",
+  "ayat": "3",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Lembaga sebagaimana dimaksud pada ayat (2) dapat memiliki fungsi konsultasi dan mediasi.",
+  "id": "P41-3@2008"
+ },
+ {
+  "pasal": "42",
+  "ayat": "",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Penyidikan terhadap tindak pidana sebagaimana dimaksud dalam Undang-Undang ini, dilakukan berdasarkan ketentuan dalam Hukum Acara Pidana dan ketentuan dalam Undang-Undang ini.",
+  "id": "P42@2008"
+ },
+ {
+  "pasal": "43",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Selain Penyidik Pejabat Polisi Negara Republik Indonesia, Pejabat Pegawai Negeri Sipil tertentu di lingkungan Pemerintah yang lingkup tugas dan tanggung jawabnya di bidang Teknologi Informasi dan Transaksi Elektronik diberi wewenang khusus sebagai penyidik sebagaimana dimaksud dalam Undang-Undang tentang Hukum Acara Pidana untuk melakukan penyidikan tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik.",
+  "id": "P43-1@2008"
+ },
+ {
+  "pasal": "43",
+  "ayat": "1",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Selain Penyidik Pejabat Polisi Negara Republik Indonesia, Pejabat Pegawai Negeri Sipil tertentu di lingkungan Pemerintah yang lingkup tugas dan tanggung jawabnya di bidang Teknologi Informasi dan Transaksi Elektronik diberi wewenang khusus sebagai penyidik sebagaimana dimaksud dalam Undang-Undang tentang Hukum Acara Pidana untuk melakukan penyidikan tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik.",
+  "id": "P43-1@2016"
+ },
+ {
+  "pasal": "43",
+  "ayat": "1",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Selain Penyidik Pejabat Polisi Negara Republik Indonesia, Pejabat Pegawai Negeri Sipil tertentu di lingkungan Pemerintah yang lingkup tugas dan tanggung jawabnya di bidang Teknologi Informasi dan Transaksi Elektronik diberi wewenang khusus sebagai penyidik sebagaimana dimaksud dalam Undang-Undang tentang Hukum Acara Pidana untuk melakukan penyidikan tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik.",
+  "id": "P43-1@2024"
+ },
+ {
+  "pasal": "43",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Penyidikan di bidang Teknologi Informasi dan Transaksi Elektronik sebagaimana dimaksud pada ayat (1) dilakukan dengan memperhatikan perlindungan terhadap privasi, kerahasiaan, kelancaran layanan publik, integritas data, atau keutuhan data sesuai dengan ketentuan Peraturan Perundang-undangan.",
+  "id": "P43-2@2008"
+ },
+ {
+  "pasal": "43",
+  "ayat": "2",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Penyidikan di bidang Teknologi Informasi dan Transaksi Elektronik sebagaimana dimaksud pada ayat (1) dilakukan dengan memperhatikan perlindungan terhadap privasi, kerahasiaan, kelancaran layanan publik, dan integritas atau keutuhan data sesuai dengan ketentuan peraturan perundang-undangan.",
+  "id": "P43-2@2016"
+ },
+ {
+  "pasal": "43",
+  "ayat": "2",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Penyidikan tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik sebagaimana dimaksud pada ayat (1) dilakukan dengan memperhatikan pelindungan terhadap privasi, kerahasiaan, kelancaran layanan publik, dan integritas atau keutuhan data sesuai dengan ketentuan peraturan perundang-undangan.",
+  "id": "P43-2@2024"
+ },
+ {
+  "pasal": "43",
+  "ayat": "3",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Penggeledahan dan/atau penyitaan terhadap sistem elektronik yang terkait dengan dugaan tindak pidana harus dilakukan atas izin ketua pengadilan negeri setempat.",
+  "id": "P43-3@2008"
+ },
+ {
+  "pasal": "43",
+  "ayat": "3",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Penggeledahan dan/atau penyitaan terhadap Sistem Elektronik yang terkait dengan dugaan tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik dilakukan sesuai dengan ketentuan hukum acara pidana.",
+  "id": "P43-3@2016"
+ },
+ {
+  "pasal": "43",
+  "ayat": "3",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Penggeledahan dan/atau penyitaan terhadap Sistem Elektronik yang terkait dengan dugaan tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik dilakukan sesuai dengan ketentuan hukum acara pidana.",
+  "id": "P43-3@2024"
+ },
+ {
+  "pasal": "43",
+  "ayat": "4",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Dalam melakukan penggeledahan dan/atau penyitaan sebagaimana dimaksud pada ayat (3), penyidik wajib menjaga terpeliharanya kepentingan pelayanan umum.",
+  "id": "P43-4@2008"
+ },
+ {
+  "pasal": "43",
+  "ayat": "4",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Dalam melakukan penggeledahan dan/atau penyitaan sebagaimana dimaksud pada ayat (3), penyidik wajib menjaga terpeliharanya kepentingan pelayanan umum.",
+  "id": "P43-4@2016"
+ },
+ {
+  "pasal": "43",
+  "ayat": "4",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Dalam melakukan penggeledahan dan/atau penyitaan sebagaimana dimaksud pada ayat (3), penyidik wajib menjaga terpeliharanya kepentingan pelayanan umum.",
+  "id": "P43-4@2024"
+ },
+ {
+  "pasal": "43",
+  "ayat": "5",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Penyidik Pegawai Negeri Sipil sebagaimana dimaksud pada ayat (1) berwenang: a. menerima laporan atau pengaduan dari seseorang tentang adanya tindak pidana berdasarkan ketentuan Undang-Undang ini; b. memanggil setiap Orang atau pihak lainnya untuk didengar dan/atau diperiksa sebagai tersangka atau saksi sehubungan dengan adanya dugaan tindak pidana di bidang terkait dengan ketentuan Undang-Undang ini; c. melakukan pemeriksaan atas kebenaran laporan atau keterangan berkenaan dengan tindak pidana berdasarkan ketentuan Undang-Undang ini; d. melakukan pemeriksaan terhadap Orang dan/atau Badan Usaha yang patut diduga melakukan tindak pidana berdasarkan Undang-Undang ini; e. melakukan pemeriksaan terhadap alat dan/atau sarana yang berkaitan dengan kegiatan Teknologi Informasi yang diduga digunakan untuk melakukan tindak pidana berdasarkan Undang-Undang ini; f. melakukan penggeledahan terhadap tempat tertentu yang diduga digunakan sebagai tempat untuk melakukan tindak pidana berdasarkan ketentuan Undang-Undang ini; g. melakukan penyegelan dan penyitaan terhadap alat dan atau sarana kegiatan Teknologi Informasi yang diduga digunakan secara menyimpang dari ketentuan Peraturan Perundang-undangan; h. meminta bantuan ahli yang diperlukan dalam penyidikan terhadap tindak pidana berdasarkan Undang-Undang ini; dan/atau i. mengadakan penghentian penyidikan tindak pidana berdasarkan Undang-Undang ini sesuai dengan ketentuan hukum acara pidana yang berlaku.",
+  "id": "P43-5@2008"
+ },
+ {
+  "pasal": "43",
+  "ayat": "5",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Penyidik Pegawai Negeri Sipil sebagaimana dimaksud pada ayat (1) berwenang: a. menerima laporan atau pengaduan dari seseorang tentang adanya tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik; b. memanggil setiap Orang atau pihak lainnya untuk didengar dan diperiksa sebagai tersangka atau saksi sehubungan dengan adanya dugaan tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik; c. melakukan pemeriksaan atas kebenaran laporan atau keterangan berkenaan dengan tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik; d. melakukan pemeriksaan terhadap Orang dan/atau Badan Usaha yang patut diduga melakukan tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik; e. melakukan pemeriksaan terhadap alat dan/atau sarana yang berkaitan dengan kegiatan Teknologi Informasi yang diduga digunakan untuk melakukan tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik; f. melakukan penggeledahan terhadap tempat tertentu yang diduga digunakan sebagai tempat untuk melakukan tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik; g. melakukan penyegelan dan penyitaan terhadap alat dan/atau sarana kegiatan Teknologi Informasi yang diduga digunakan secara menyimpang dari ketentuan peraturan perundang-undangan; h. membuat suatu data dan/atau Sistem Elektronik yang terkait tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik agar tidak dapat diakses; i. meminta informasi yang terdapat di dalam Sistem Elektronik atau informasi yang dihasilkan oleh Sistem Elektronik kepada Penyelenggara Sistem Elektronik yang terkait dengan tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik; j. meminta bantuan ahli yang diperlukan dalam penyidikan terhadap tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik; dan/atau k. mengadakan penghentian penyidikan tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik sesuai dengan ketentuan hukum acara pidana.",
+  "id": "P43-5@2016"
+ },
+ {
+  "pasal": "43",
+  "ayat": "5",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Penyidik Pejabat Pegawai Negeri Sipil sebagaimana dimaksud pada ayat (1) berwenang: a. menerima laporan atau pengaduan dari seseorang tentang adanya tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik; b. memanggil setiap Orang atau pihak lainnya untuk didengar dan diperiksa sebagai tersangka atau saksi sehubungan dengan adanya dugaan tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik; c. melakukan pemeriksaan atas kebenaran laporan atau keterangan berkenaan dengan tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik; d. melakukan pemeriksaan terhadap Orang dan/atau Badan Usaha yang patut diduga melakukan tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik; e. melakukan pemeriksaan terhadap alat dan/atau sarana yang berkaitan dengan kegiatan Teknologi Informasi yang diduga digunakan untuk melakukan tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik; f. melakukan penggeledahan terhadap tempat tertentu yang diduga digunakan sebagai tempat untuk melakukan tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik; g. melakukan penyegelan dan penyitaan terhadap alat dan/atau sarana kegiatan Teknologi Informasi yang diduga digunakan secara menyimpang dari ketentuan peraturan perundang-undangan; h. membuat suatu data dan/atau Sistem Elektronik yang terkait tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik agar tidak dapat diakses; i. meminta informasi yang terdapat di dalam Sistem Elektronik atau informasi yang dihasilkan oleh Sistem Elektronik kepada Penyelenggara Sistem Elektronik yang terkait dengan tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik; j. meminta bantuan ahli yang diperlukan dalam penyidikan terhadap tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik; k. mengadakan penghentian penyidikan tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik sesuai dengan ketentuan hukum acara pidana; dan/atau l. memerintahkan kepada Penyelenggara Sistem Elektronik untuk melakukan pemutusan Akses secara sementara terhadap akun media sosial, rekening bank, uang elektronik, dan/atau aset digital.",
+  "id": "P43-5@2024"
+ },
+ {
+  "pasal": "43",
+  "ayat": "6",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Dalam hal melakukan penangkapan dan penahanan, penyidik melalui penuntut umum wajib meminta penetapan ketua pengadilan negeri setempat dalam waktu satu kali dua puluh empat jam.",
+  "id": "P43-6@2008"
+ },
+ {
+  "pasal": "43",
+  "ayat": "6",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Penangkapan dan penahanan terhadap pelaku tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik dilakukan sesuai dengan ketentuan hukum acara pidana.",
+  "id": "P43-6@2016"
+ },
+ {
+  "pasal": "43",
+  "ayat": "6",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Penangkapan dan penahanan terhadap pelaku tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik dilakukan sesuai dengan ketentuan hukum acara pidana.",
+  "id": "P43-6@2024"
+ },
+ {
+  "pasal": "43",
+  "ayat": "7",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Penyidik Pegawai Negeri Sipil sebagaimana dimaksud pada ayat (1) berkoordinasi dengan Penyidik Pejabat Polisi Negara Republik Indonesia memberitahukan dimulainya penyidikan dan menyampaikan hasilnya kepada penuntut umum.",
+  "id": "P43-7@2008"
+ },
+ {
+  "pasal": "43",
+  "ayat": "7",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Penyidik Pejabat Pegawai Negeri Sipil sebagaimana dimaksud pada ayat (1) dalam melaksanakan tugasnya memberitahukan dimulainya penyidikan kepada Penuntut Umum melalui Penyidik Pejabat Polisi Negara Republik Indonesia.",
+  "id": "P43-7@2016"
+ },
+ {
+  "pasal": "43",
+  "ayat": "7",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Penyidik Pejabat Pegawai Negeri Sipil sebagaimana dimaksud pada ayat (1) dalam melaksanakan tugasnya memberitahukan dimulainya penyidikan kepada Penuntut Umum melalui Penyidik Pejabat Polisi Negara Republik Indonesia.",
+  "id": "P43-7@2024"
+ },
+ {
+  "pasal": "43",
+  "ayat": "7a",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Dalam hal penyidikan sudah selesai, Penyidik Pejabat Pegawai Negeri Sipil sebagaimana dimaksud pada ayat (1) menyampaikan hasil penyidikannya kepada Penuntut Umum melalui Penyidik Pejabat Polisi Negara Republik Indonesia.",
+  "id": "P43-7a@2016"
+ },
+ {
+  "pasal": "43",
+  "ayat": "7a",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Dalam hal penyidikan sudah selesai, Penyidik Pejabat Pegawai Negeri Sipil sebagaimana dimaksud pada ayat (1) menyampaikan hasil penyidikannya kepada Penuntut Umum melalui Penyidik Pejabat Polisi Negara Republik Indonesia.",
+  "id": "P43-7a@2024"
+ },
+ {
+  "pasal": "43",
+  "ayat": "8",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Dalam rangka mengungkap tindak pidana Informasi Elektronik dan Transaksi Elektronik, penyidik dapat berkerja sama dengan penyidik negara lain untuk berbagi informasi dan alat bukti.",
+  "id": "P43-8@2008"
+ },
+ {
+  "pasal": "43",
+  "ayat": "8",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Dalam rangka mengungkap tindak pidana Informasi Elektronik dan Transaksi Elektronik, penyidik dapat berkerja sama dengan penyidik negara lain untuk berbagi informasi dan alat bukti sesuai dengan ketentuan peraturan perundang-undangan.",
+  "id": "P43-8@2016"
+ },
+ {
+  "pasal": "43",
+  "ayat": "8",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Dalam rangka mengungkap tindak pidana di bidang Teknologi Informasi dan Transaksi Elektronik, penyidik dapat bekerja sama dengan penyidik negara lain untuk berbagi informasi dan alat bukti sesuai dengan ketentuan peraturan perundang-undangan.",
+  "id": "P43-8@2024"
+ },
+ {
+  "pasal": "44",
+  "ayat": "",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Alat bukti penyidikan, penuntutan dan pemeriksaan di sidang pengadilan menurut ketentuan Undang-Undang ini adalah sebagai berikut: a. alat bukti sebagaimana dimaksud dalam ketentuan Perundang-undangan; dan b. alat bukti lain berupa Informasi Elektronik dan/atau Dokumen Elektronik sebagaimana dimaksud dalam Pasal 1 angka 1 dan angka 4 serta Pasal 5 ayat (1), ayat (2), dan ayat (3).",
+  "id": "P44@2008"
+ },
+ {
+  "pasal": "45",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Setiap Orang yang memenuhi unsur sebagaimana dimaksud dalam Pasal 27 ayat (1), ayat (2), ayat (3), atau ayat",
+  "id": "P45-1@2008"
+ },
+ {
+  "pasal": "45",
+  "ayat": "1",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Setiap Orang yang dengan sengaja dan tanpa hak mendistribusikan dan/atau mentransmisikan dan/atau membuat dapat diaksesnya Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan yang melanggar kesusilaan sebagaimana dimaksud dalam Pasal 27 ayat (1) dipidana dengan pidana penjara paling lama 6 (enam) tahun dan/atau denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).",
+  "id": "P45-1@2016"
+ },
+ {
+  "pasal": "45",
+  "ayat": "1",
+  "sumber": "UU 1/2024",
+  "status": "berakhir_kuhp",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang dengan sengaja dan tanpa hak menyiarkan, mempertunjukkan, mendistribusikan, mentransmisikan, dan/atau membuat dapat diaksesnya Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan yang melanggar kesusilaan untuk diketahui umum sebagaimana dimaksud dalam Pasal 27 ayat (1) dipidana dengan pidana penjara paling lama 6 (enam) tahun dan/atau denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).",
+  "id": "P45-1@2024"
+ },
+ {
+  "pasal": "45",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Setiap Orang yang memenuhi unsur sebagaimana dimaksud dalam Pasal 28 ayat (1) atau ayat (2) dipidana dengan pidana penjara paling lama 6 (enam) tahun dan/atau denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).",
+  "id": "P45-2@2008"
+ },
+ {
+  "pasal": "45",
+  "ayat": "2",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Setiap Orang yang dengan sengaja dan tanpa hak mendistribusikan dan/atau mentransmisikan dan/atau membuat dapat diaksesnya Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan perjudian sebagaimana dimaksud dalam Pasal 27 ayat (2) dipidana dengan pidana penjara paling lama 6 (enam) tahun dan/atau denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).",
+  "id": "P45-2@2016"
+ },
+ {
+  "pasal": "45",
+  "ayat": "2",
+  "sumber": "UU 1/2024",
+  "status": "berakhir_kuhp",
+  "digantikan_oleh": null,
+  "teks": "Perbuatan sebagaimana dimaksud pada ayat (1) tidak dipidana dalam hal: a. dilakukan demi kepentingan umum; b. dilakukan untuk pembelaan atas dirinya sendiri; atau c. Informasi Elektronik dan/atau Dokumen Elektronik tersebut merupakan karya seni, budaya, olahraga, kesehatan, dan/atau ilmu pengetahuan.",
+  "id": "P45-2@2024"
+ },
+ {
+  "pasal": "45",
+  "ayat": "3",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "Setiap Orang yang memenuhi unsur sebagaimana dimaksud dalam Pasal 29 dipidana dengan pidana penjara paling lama 12 (dua belas) tahun dan/atau denda paling banyak Rp2.000.000.000,00 (dua miliar rupiah).",
+  "id": "P45-3@2008"
+ },
+ {
+  "pasal": "45",
+  "ayat": "3",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Setiap Orang yang dengan sengaja dan tanpa hak mendistribusikan dan/atau mentransmisikan dan/atau membuat dapat diaksesnya Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan penghinaan dan/atau pencemaran nama baik sebagaimana dimaksud dalam Pasal 27 ayat (3) dipidana dengan pidana penjara paling lama 4 (empat) tahun dan/atau denda paling banyak Rp750.000.000,00 (tujuh ratus lima puluh juta rupiah).",
+  "id": "P45-3@2016"
+ },
+ {
+  "pasal": "45",
+  "ayat": "3",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang dengan sengaja dan tanpa hak mendistribusikan, mentransmisikan, dan/atau membuat dapat diaksesnya Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan perjudian sebagaimana dimaksud dalam Pasal 27 ayat (2) dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun dan/atau denda paling banyak Rp10.000.000.000,00 (sepuluh miliar rupiah).",
+  "id": "P45-3@2024"
+ },
+ {
+  "pasal": "45",
+  "ayat": "4",
+  "sumber": "UU 11/2008",
+  "status": "diubah",
+  "digantikan_oleh": "UU 19/2016",
+  "teks": "dipidana dengan pidana penjara paling lama 6 (enam) tahun dan/atau denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).",
+  "id": "P45-4@2008"
+ },
+ {
+  "pasal": "45",
+  "ayat": "4",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Setiap Orang yang dengan sengaja dan tanpa hak mendistribusikan dan/atau mentransmisikan dan/atau membuat dapat diaksesnya Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan pemerasan dan/atau pengancaman sebagaimana dimaksud dalam Pasal 27 ayat (4) dipidana dengan pidana penjara paling lama 6 (enam) tahun dan/atau denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).",
+  "id": "P45-4@2016"
+ },
+ {
+  "pasal": "45",
+  "ayat": "4",
+  "sumber": "UU 1/2024",
+  "status": "berakhir_kuhp",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang dengan sengaja menyerang kehormatan atau nama baik orang lain dengan cara menuduhkan suatu hal, dengan maksud supaya hal tersebut diketahui umum dalam bentuk Informasi Elektronik dan/atau Dokumen Elektronik yang dilakukan melalui Sistem Elektronik sebagaimana dimaksud dalam Pasal 27A dipidana dengan pidana penjara paling lama 2 (dua) tahun dan/atau denda paling banyak Rp400.000.000,00 (empat ratus juta rupiah).",
+  "id": "P45-4@2024"
+ },
+ {
+  "pasal": "45",
+  "ayat": "5",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Ketentuan sebagaimana dimaksud pada ayat (3) merupakan delik aduan.",
+  "id": "P45-5@2016"
+ },
+ {
+  "pasal": "45",
+  "ayat": "5",
+  "sumber": "UU 1/2024",
+  "status": "berakhir_kuhp",
+  "digantikan_oleh": null,
+  "teks": "Ketentuan sebagaimana dimaksud pada ayat (4) merupakan tindak pidana aduan yang hanya dapat dituntut atas pengaduan korban atau orang yang terkena tindak pidana dan bukan oleh badan hukum.",
+  "id": "P45-5@2024"
+ },
+ {
+  "pasal": "45",
+  "ayat": "6",
+  "sumber": "UU 1/2024",
+  "status": "berakhir_kuhp",
+  "digantikan_oleh": null,
+  "teks": "Dalam hal perbuatan sebagaimana dimaksud pada ayat (4) tidak dapat dibuktikan kebenarannya dan bertentangan dengan apa yang diketahui padahal telah diberi kesempatan untuk membuktikannya, dipidana karena fitnah dengan pidana penjara paling lama 4 (empat) tahun dan/atau denda paling banyak Rp750.000.000,00 (tujuh ratus lima puluh juta rupiah).",
+  "id": "P45-6@2024"
+ },
+ {
+  "pasal": "45",
+  "ayat": "7",
+  "sumber": "UU 1/2024",
+  "status": "berakhir_kuhp",
+  "digantikan_oleh": null,
+  "teks": "Perbuatan sebagaimana dimaksud pada ayat (4) tidak dipidana dalam hal: a. dilakukan untuk kepentingan umum; atau b. dilakukan karena terpaksa membela diri.",
+  "id": "P45-7@2024"
+ },
+ {
+  "pasal": "45",
+  "ayat": "8",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang dengan sengaja dan tanpa hak mendistribusikan dan/atau mentransmisikan Informasi Elektronik dan/atau Dokumen Elektronik, dengan maksud untuk menguntungkan diri sendiri atau orang lain secara melawan hukum, memaksa orang dengan ancaman kekerasan untuk: a. memberikan suatu barang, yang sebagian atau seluruhnya milik orang tersebut atau milik orang lain; atau b. memberi utang, membuat pengakuan utang, atau menghapuskan piutang, sebagaimana dimaksud dalam Pasal 27B ayat (1) dipidana dengan pidana penjara paling lama 6 (enam) tahun dan/atau denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).",
+  "id": "P45-8@2024"
+ },
+ {
+  "pasal": "45",
+  "ayat": "9",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Dalam hal perbuatan sebagaimana dimaksud pada ayat (8) dilakukan dalam lingkungan keluarga, penuntutan pidana hanya dapat dilakukan atas aduan.",
+  "id": "P45-9@2024"
+ },
+ {
+  "pasal": "45",
+  "ayat": "10",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang dengan sengaja dan tanpa hak mendistribusikan dan/atau mentransmisikan Informasi Elektronik dan/atau Dokumen Elektronik, dengan maksud untuk menguntungkan diri sendiri atau orang lain secara melawan hukum, dengan ancaman pencemaran atau dengan ancaman akan membuka rahasia, memaksa orang supaya: a. memberikan suatu barang yang sebagian atau seluruhnya milik orang tersebut atau milik orang lain; atau b. memberi utang, membuat pengakuan utang, atau menghapuskan piutang, sebagaimana dimaksud dalam Pasal 27B ayat (2) dipidana dengan pidana penjara paling lama 6 (enam) tahun dan/atau denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).",
+  "id": "P45-10@2024"
+ },
+ {
+  "pasal": "45",
+  "ayat": "11",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Tindak pidana sebagaimana dimaksud pada ayat (10) hanya dapat dituntut atas pengaduan korban tindak pidana.",
+  "id": "P45-11@2024"
+ },
+ {
+  "pasal": "45A",
+  "ayat": "1",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Setiap Orang yang dengan sengaja dan tanpa hak menyebarkan berita bohong dan menyesatkan yang mengakibatkan kerugian konsumen dalam Transaksi Elektronik sebagaimana dimaksud dalam Pasal 28 ayat (1) dipidana dengan pidana penjara paling lama 6 (enam) tahun dan/atau denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).",
+  "id": "P45A-1@2016"
+ },
+ {
+  "pasal": "45A",
+  "ayat": "1",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang dengan sengaja mendistribusikan dan/atau mentransmisikan Informasi Elektronik dan/atau Dokumen Elektronik yang berisi pemberitahuan bohong atau informasi menyesatkan yang mengakibatkan kerugian materiel bagi konsumen dalam Transaksi Elektronik sebagaimana dimaksud dalam Pasal 28 ayat (1) dipidana dengan pidana penjara paling lama 6 (enam) tahun dan/atau denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).",
+  "id": "P45A-1@2024"
+ },
+ {
+  "pasal": "45A",
+  "ayat": "2",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Setiap Orang yang dengan sengaja dan tanpa hak menyebarkan informasi yang ditujukan untuk menimbulkan rasa kebencian atau permusuhan individu dan/atau kelompok masyarakat tertentu berdasarkan atas suku, agama, ras, dan antargolongan (SARA) sebagaimana dimaksud dalam Pasal 28 ayat (2) dipidana dengan pidana penjara paling lama 6 (enam) tahun dan/atau denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).",
+  "id": "P45A-2@2016"
+ },
+ {
+  "pasal": "45A",
+  "ayat": "2",
+  "sumber": "UU 1/2024",
+  "status": "berakhir_kuhp",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang dengan sengaja dan tanpa hak mendistribusikan dan/atau mentransmisikan Informasi Elektronik dan/atau Dokumen Elektronik yang sifatnya menghasut, mengajak, atau memengaruhi orang lain sehingga menimbulkan rasa kebencian atau permusuhan terhadap individu dan/atau kelompok masyarakat tertentu berdasarkan ras, kebangsaan, etnis, warna kulit, agama, kepercayaan, jenis kelamin, disabilitas mental, atau disabilitas fisik sebagaimana dimaksud dalam Pasal 28 ayat (2) dipidana dengan pidana penjara paling lama 6 (enam) tahun dan/atau denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).",
+  "id": "P45A-2@2024"
+ },
+ {
+  "pasal": "45A",
+  "ayat": "3",
+  "sumber": "UU 1/2024",
+  "status": "berakhir_kuhp",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang dengan sengaja menyebarkan Informasi Elektronik dan/atau Dokumen Elektronik yang diketahuinya memuat pemberitahuan bohong yang menimbulkan kerusuhan di masyarakat sebagaimana dimaksud dalam Pasal 28 ayat (3) dipidana dengan pidana penjara paling lama 6 (enam) tahun dan/atau denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).",
+  "id": "P45A-3@2024"
+ },
+ {
+  "pasal": "45B",
+  "ayat": "",
+  "sumber": "UU 19/2016",
+  "status": "diubah",
+  "digantikan_oleh": "UU 1/2024",
+  "teks": "Setiap Orang yang dengan sengaja dan tanpa hak mengirimkan Informasi Elektronik dan/atau Dokumen Elektronik yang berisi ancaman kekerasan atau menakut-nakuti yang ditujukan secara pribadi sebagaimana dimaksud dalam Pasal 29 dipidana dengan pidana penjara paling lama 4 (empat) tahun dan/atau denda paling banyak Rp750.000.000,00 (tujuh ratus lima puluh juta rupiah).",
+  "id": "P45B@2016"
+ },
+ {
+  "pasal": "45B",
+  "ayat": "",
+  "sumber": "UU 1/2024",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang dengan sengaja dan tanpa hak mengirimkan Informasi Elektronik dan/atau Dokumen Elektronik secara langsung kepada korban yang berisi ancaman kekerasan dan/atau menakut-nakuti sebagaimana dimaksud dalam Pasal 29 dipidana dengan pidana penjara paling lama 4 (empat) tahun dan/atau denda paling banyak Rp750.000.000,00 (tujuh ratus lima puluh juta rupiah).",
+  "id": "P45B@2024"
+ },
+ {
+  "pasal": "46",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang memenuhi unsur sebagaimana dimaksud dalam Pasal 30 ayat (1) dipidana dengan pidana penjara paling lama 6 (enam) tahun dan/atau denda paling banyak Rp600.000.000,00 (enam ratus juta rupiah).",
+  "id": "P46-1@2008"
+ },
+ {
+  "pasal": "46",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang memenuhi unsur sebagaimana dimaksud dalam Pasal 30 ayat (2) dipidana dengan pidana penjara paling lama 7 (tujuh) tahun dan/atau denda paling banyak Rp700.000.000,00 (tujuh ratus juta rupiah).",
+  "id": "P46-2@2008"
+ },
+ {
+  "pasal": "46",
+  "ayat": "3",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang memenuhi unsur sebagaimana dimaksud dalam Pasal 30 ayat (3) dipidana dengan pidana penjara paling lama 8 (delapan) tahun dan/atau denda paling banyak Rp800.000.000,00 (delapan ratus juta rupiah).",
+  "id": "P46-3@2008"
+ },
+ {
+  "pasal": "47",
+  "ayat": "",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang memenuhi unsur sebagaimana dimaksud dalam Pasal 31 ayat (1) atau ayat (2) dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun dan/atau denda paling banyak Rp800.000.000,00 (delapan ratus juta rupiah).",
+  "id": "P47@2008"
+ },
+ {
+  "pasal": "48",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang memenuhi unsur sebagaimana dimaksud dalam Pasal 32 ayat (1) dipidana dengan pidana penjara paling lama 8 (delapan) tahun dan/atau denda paling banyak Rp2.000.000.000,00 (dua miliar rupiah).",
+  "id": "P48-1@2008"
+ },
+ {
+  "pasal": "48",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang memenuhi unsur sebagaimana dimaksud dalam Pasal 32 ayat (2) dipidana dengan pidana penjara paling lama 9 (semb ilan) tahun dan/atau denda paling banyak Rp3.000.000.000,00 (tiga miliar rupiah).",
+  "id": "P48-2@2008"
+ },
+ {
+  "pasal": "48",
+  "ayat": "3",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang memenuhi unsur sebagaimana dimaksud dalam Pasal 32 ayat (3) dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun dan/atau denda paling banyak Rp5.000.000.000,00 (lima miliar rupiah).",
+  "id": "P48-3@2008"
+ },
+ {
+  "pasal": "49",
+  "ayat": "",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang memenuhi unsur sebagaimana dimaksud dalam Pasal 33, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun dan/atau denda paling banyak Rp10.000.000.000,00 (sepuluh miliar rupiah).",
+  "id": "P49@2008"
+ },
+ {
+  "pasal": "50",
+  "ayat": "",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang memenuhi unsur sebagaimana dimaksud dalam Pasal 34 ayat (1) dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun dan/atau denda paling banyak Rp10.000.000.000,00 (sepuluh miliar rupiah).",
+  "id": "P50@2008"
+ },
+ {
+  "pasal": "51",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang memenuhi unsur sebagaimana dimaksud dalam Pasal 35 dipidana dengan pidana penjara paling lama 12 (dua belas) tahun dan/atau denda paling banyak Rp12.000.000.000,00 (dua belas miliar rupiah).",
+  "id": "P51-1@2008"
+ },
+ {
+  "pasal": "51",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Setiap Orang yang memenuhi unsur sebagaimana dimaksud dalam Pasal 36 dipidana dengan pidana penjara paling lama 12 (dua belas) tahun dan/atau denda paling banyak Rp12.000.000.000,00 (dua belas miliar rupiah).",
+  "id": "P51-2@2008"
+ },
+ {
+  "pasal": "52",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Dalam hal tindak pidana sebagaimana dimaksud dalam Pasal 27 ayat (1) menyangkut kesusilaan atau eksploitasi seksual terhadap anak dikenakan pemberatan sepertiga dari pidana pokok.",
+  "id": "P52-1@2008"
+ },
+ {
+  "pasal": "52",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Dalam hal perbuatan sebagaimana dimaksud dalam Pasal 30 sampai dengan Pasal 37 ditujukan terhadap Komputer dan/atau Sistem Elektronik serta Informasi Elektronik dan/atau Dokumen Elektronik milik Pemerintah dan/atau yang digunakan untuk layanan publik dipidana dengan pidana pokok ditambah sepertiga.",
+  "id": "P52-2@2008"
+ },
+ {
+  "pasal": "52",
+  "ayat": "3",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Dalam hal perbuatan sebagaimana dimaksud dalam Pasal 30 sampai dengan Pasal 37 ditujukan terhadap Komputer dan/atau Sistem Elektronik serta Informasi Elektronik dan/atau Dokumen Elektronik milik Pemerintah dan/atau badan strategis termasuk dan tidak terbatas pada lembaga pertahanan, bank sentral, perbankan, keuangan, lembaga internasional, otoritas penerbangan diancam dengan pidana maksimal ancaman pidana pokok masing-masing Pasal ditambah dua pertiga.",
+  "id": "P52-3@2008"
+ },
+ {
+  "pasal": "52",
+  "ayat": "4",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Dalam hal tindak pidana sebagaimana dimaksud dalam Pasal 27 sampai dengan Pasal 37 dilakukan oleh korporasi dipidana dengan pidana pokok ditambah dua pertiga.",
+  "id": "P52-4@2008"
+ },
+ {
+  "pasal": "53",
+  "ayat": "",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Pada saat berlakunya Undang-U ndang ini, semua Peraturan Perundang-undangan dan kelembagaan yang berhubungan dengan pemanfaatan Teknologi Informasi yang tidak bertentangan dengan Undang-Undang ini dinyatakan tetap berlaku.",
+  "id": "P53@2008"
+ },
+ {
+  "pasal": "54",
+  "ayat": "1",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Undang-Undang ini mulai berlaku pada tanggal diundangkan.",
+  "id": "P54-1@2008"
+ },
+ {
+  "pasal": "54",
+  "ayat": "2",
+  "sumber": "UU 11/2008",
+  "status": "berlaku",
+  "digantikan_oleh": null,
+  "teks": "Peraturan Pemerintah harus sudah ditetapkan paling lama 2 (dua) tahun setelah diundangkannya Undang-Undang ini.",
+  "id": "P54-2@2008"
+ }
+]

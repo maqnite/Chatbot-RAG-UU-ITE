@@ -1,0 +1,41 @@
+no,kategori,pertanyaan,hybrid (FP1),minilm,bge
+1,definisi,Apa yang dimaksud dengan Informasi Elektronik?,10,1,1
+2,definisi,Apa itu Tanda Tangan Elektronik?,1,1,1
+3,definisi,Siapa yang disebut Penyelenggara Sistem Elektronik?,1,1,1
+4,definisi,Apa pengertian Nama Domain?,4,1,1
+5,pembuktian,Apakah hasil cetak dokumen elektronik sah sebagai alat bukti hukum?,1,1,1
+6,tanda tangan,Apa syarat Tanda Tangan Elektronik memiliki kekuatan hukum yang sah?,1,1,1
+7,sertifikasi,Layanan apa saja yang dapat diselenggarakan Penyelenggara Sertifikasi Elektronik?,1,1,1
+8,sertifikasi,Apakah Penyelenggara Sertifikasi Elektronik harus berbadan hukum Indonesia?,1,1,1
+9,anak,Apa kewajiban Penyelenggara Sistem Elektronik terkait anak yang memakai layanannya?,1,1,1
+10,anak,Apa sanksi jika platform melanggar kewajiban pelindungan anak?,7,6,6
+11,transaksi,Transaksi elektronik berisiko tinggi harus menggunakan apa?,1,1,1
+12,transaksi,Kapan kontrak elektronik internasional berklausula baku tunduk pada hukum Indonesia?,1,1,1
+13,transaksi,Kapan suatu transaksi elektronik dianggap terjadi?,1,1,1
+14,data pribadi,Bisakah saya meminta penghapusan informasi tentang saya yang sudah tidak relevan?,2,1,2
+15,data pribadi,Apakah penggunaan data pribadi lewat media elektronik perlu persetujuan?,1,1,1
+16,akses ilegal,Apa hukuman mengakses komputer milik orang lain tanpa hak?,1,1,1
+17,akses ilegal,Berapa ancaman pidana membobol sistem pengamanan komputer?,1,3,1
+18,intersepsi,Apakah menyadap komunikasi elektronik orang lain dilarang?,5,2,1
+19,data,Apa ancaman pidana bagi orang yang mengubah atau merusak dokumen elektronik milik orang lain?,1,3,3
+20,manipulasi,Apa hukuman memalsukan dokumen elektronik agar dianggap data otentik?,1,1,1
+21,kesusilaan,Apakah penyebaran konten asusila masih diatur di UU ITE?,0,0,0
+22,kesusilaan,Kapan penyebaran konten melanggar kesusilaan tidak dipidana menurut UU 1 Tahun 2024?,7,6,2
+23,judi,Berapa ancaman pidana menyebarkan konten perjudian online?,1,1,1
+24,judi,Apakah hukuman untuk konten judi online berubah dibanding aturan sebelumnya?,0,1,1
+25,pencemaran,Pasal mana yang mengatur pencemaran nama baik dalam UU ITE dan apakah masih berlaku?,1,1,1
+26,pencemaran,Apakah Pasal 27 ayat (3) UU ITE masih ada?,1,1,1
+27,pencemaran,Siapa yang boleh mengadukan tindak pidana menyerang nama baik menurut UU 1 Tahun 2024?,4,5,3
+28,pemerasan,Apa hukuman memeras orang dengan ancaman kekerasan melalui media elektronik?,3,2,1
+29,pemerasan,Bagaimana aturan jika seseorang diancam akan dibuka rahasianya agar menyerahkan uang?,1,1,1
+30,berita bohong,Apa ancaman menyebarkan berita bohong yang merugikan konsumen?,3,1,1
+31,kebencian,Apakah ujaran kebencian berbasis SARA masih dipidana lewat UU ITE?,1,1,1
+32,berita bohong,Bagaimana UU ITE mengatur hoaks yang menimbulkan kerusuhan?,2,1,1
+33,ancaman,Apa hukuman mengirim ancaman kekerasan langsung kepada korban lewat pesan elektronik?,1,1,1
+34,pemerintah,Apa wewenang pemerintah terhadap konten yang melanggar hukum?,1,1,1
+35,pemerintah,Dapatkah pemerintah memerintahkan moderasi konten yang berbahaya bagi nyawa?,1,1,1
+36,penyidikan,Bisakah penyidik PPNS memblokir rekening bank dalam perkara ITE?,2,1,1
+37,gugatan,Apakah masyarakat bisa menggugat penyelenggara sistem elektronik secara bersama-sama?,1,1,1
+38,pemberatan,Bagaimana jika tindak pidana ITE dilakukan oleh korporasi?,1,1,1
+39,wilayah,Apakah UU ITE berlaku untuk perbuatan yang dilakukan di luar Indonesia?,1,1,1
+40,nama domain,Apa prinsip kepemilikan Nama Domain?,2,1,2
